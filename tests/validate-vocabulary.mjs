@@ -1,0 +1,16 @@
+import assert from "node:assert/strict";
+import {normalizeTerm,makeVocabularyCard,gradeCard,dueCards,searchVocabulary} from "../assets/js/vocabulary-core.js";
+const now=Date.parse("2026-12-01T07:00:00.000Z");
+assert.equal(normalizeTerm("ÉTUDIANT."),"étudiant");
+const card=makeVocabularyCard({lang:"fr",word:"étudie",entry:{lemma:"étudier",meaning:"学习",pos:"动词"},day:10,sentence:"J'étudie le français.",now});
+assert.equal(card.id,"fr:étudier");assert.equal(card.meaning,"学习");assert.equal(dueCards([card],now).length,1);
+const again=gradeCard(card,"again",now);assert.equal(Date.parse(again.dueAt)-now,600000);assert.equal(again.repetitions,0);
+const hard=gradeCard(card,"hard",now);assert.equal(hard.intervalDays,1);assert.equal(hard.repetitions,1);
+const good=gradeCard(card,"good",now);assert.equal(good.intervalDays,1);assert.equal(good.repetitions,1);
+const secondGood=gradeCard(good,"good",now);assert.equal(secondGood.intervalDays,3);
+const easy=gradeCard(card,"easy",now);assert.equal(easy.intervalDays,4);assert.equal(easy.easeFactor,2.65);
+assert.equal(dueCards([good],now+86400000).length,1);
+assert.equal(searchVocabulary([card], "学").length,1);
+assert.equal(searchVocabulary([card], "", "de").length,0);
+assert.throws(()=>gradeCard(card,"unknown",now),TypeError);
+console.log("LanguageLab vocabulary core validation passed: normalization, card creation, 4 review grades, due queue and search.");
