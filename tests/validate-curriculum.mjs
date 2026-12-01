@@ -1,5 +1,5 @@
 import { readFile } from "node:fs/promises";import assert from "node:assert/strict";
 const c=JSON.parse(await readFile(new URL("../data/curriculum.json",import.meta.url),"utf8"));
-assert.equal(c.version,"1.1.0");assert.equal(c.lessons.length,14);assert.deepEqual(c.languages,["fr","de"]);assert.equal(c.categories.length,5);
+assert.equal(c.version,"1.2.0");assert.equal(c.lessons.length,14);assert.deepEqual(c.languages,["fr","de"]);assert.equal(c.categories.length,5);
 for(const [i,l] of c.lessons.entries()){assert.equal(l.day,i+1);assert.ok(l.theme&&l.focus&&l.culture);for(const lang of ["fr","de"]){assert.ok(l[lang]);assert.ok(l[lang].sentences.length>=2);assert.equal(l[lang].sentences.length,l[lang].translations.length);assert.ok(Object.keys(l[lang].words).length>=4)}assert.ok(l.question.options.length>=3);assert.ok(l.question.answer>=0&&l.question.answer<l.question.options.length)}
 console.log("LanguageLab curriculum validation passed: 14 bilingual lessons, 5 culture domains.");
