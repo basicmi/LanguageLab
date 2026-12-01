@@ -26,7 +26,7 @@ for(const [i,lesson] of curriculum.lessons.entries()){
     }
   }
 }
-assert.match(app,/^import \{normalizeTerm,makeVocabularyCard,gradeCard,dueCards,searchVocabulary\} from "\.\/vocabulary-core\.js";/);
+assert.match(app,/^import \\{normalizeTerm,makeVocabularyCard,gradeCard,dueCards,searchVocabulary,getLessonVocabularyProfile,getVocabularyTokenStatus\\} from "\\.\\/vocabulary-core\\.js";/);
 assert.doesNotThrow(()=>new Function(app.replace(/^import .*;\s*/, "")),"app.js module body syntax");
 assert.match(sw,/languagelab-v1\.4\.0/,"service worker cache version");
 assert.match(app,/lessonVocabularyPanel/,"adaptive vocabulary panel");
