@@ -1,5 +1,5 @@
 export function normalizeTerm(value){
-  return String(value??"").toLocaleLowerCase().normalize("NFC").replace(/[.,!?;:()[\\]{}«»“”"’‘]/g,"").trim();
+  return String(value??"").toLocaleLowerCase().normalize("NFC").replace(/[.,!?;:(){}«»“”’‘]/g,"").trim();
 }
 export function makeVocabularyCard({lang,word,entry={},day=1,sentence="",now=Date.now()}){
   if(!["fr","de"].includes(lang))throw new TypeError("lang must be fr or de");
