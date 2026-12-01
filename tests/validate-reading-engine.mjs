@@ -26,6 +26,6 @@ for(const [i,lesson] of curriculum.lessons.entries()){
     }
   }
 }
-assert.doesNotThrow(()=>new Function(app),"app.js syntax");
+assert.match(app,/^import \\{normalizeTerm,makeVocabularyCard,gradeCard,dueCards,searchVocabulary\\} from "\\.\\/vocabulary-core\\.js";/);\nassert.doesNotThrow(()=>new Function(app.replace(/^import .*;\\s*/, "")),"app.js module body syntax");
 assert.match(sw,/languagelab-v1\.2\.0/,"service worker cache version");
 console.log(`Reading engine validation passed: ${sentenceCount} sentence analyses, ${chunkCount} phrase chunks, ${morphologyCount} morphology entries.`);
