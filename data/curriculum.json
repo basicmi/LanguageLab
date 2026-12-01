@@ -1,0 +1,1340 @@
+{
+  "version": "1.1.0",
+  "title": "LanguageLab · 14 天法德并行阅读入门",
+  "description": "每天约 30 分钟，以同主题法语与德语对照阅读为核心。",
+  "languages": [
+    "fr",
+    "de"
+  ],
+  "categories": [
+    {
+      "id": "literature",
+      "label": "文学",
+      "description": "小说、人物、叙事与阅读"
+    },
+    {
+      "id": "philosophy",
+      "label": "哲学",
+      "description": "自由、时间、知识与思考"
+    },
+    {
+      "id": "history",
+      "label": "历史",
+      "description": "城市、时代、记忆与现代性"
+    },
+    {
+      "id": "art",
+      "label": "艺术",
+      "description": "观看、形式、色彩与感知"
+    },
+    {
+      "id": "society",
+      "label": "社会",
+      "description": "身份、家庭、公共生活与共同体"
+    }
+  ],
+  "lessons": [
+    {
+      "day": 1,
+      "theme": "自我与身份",
+      "category": "society",
+      "level": "A1",
+      "focus": "自我介绍 · 主语代词 · 现在时",
+      "culture": "法语 s'appeler 是自反动词；德语 heißen 直接表示“名叫”。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Je m'appelle Claire et j'habite à Lyon.",
+          "Je suis étudiante et j'aime lire."
+        ],
+        "translations": [
+          "我叫 Claire，住在里昂。",
+          "我是一名学生，喜欢阅读。"
+        ],
+        "words": {
+          "m'appelle": {
+            "lemma": "s'appeler",
+            "pos": "动词",
+            "meaning": "叫作",
+            "note": "自反动词，m' 随 je 变化。"
+          },
+          "habite": {
+            "lemma": "habiter",
+            "pos": "动词",
+            "meaning": "居住",
+            "note": "第一人称单数现在时。"
+          },
+          "étudiante": {
+            "lemma": "étudiante",
+            "pos": "名词",
+            "meaning": "女学生",
+            "note": "阴性身份名词。"
+          },
+          "lire": {
+            "lemma": "lire",
+            "pos": "动词",
+            "meaning": "阅读",
+            "note": "不定式。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Ich heiße Anna und wohne in Berlin.",
+          "Ich bin Studentin und lese gern."
+        ],
+        "translations": [
+          "我叫 Anna，住在柏林。",
+          "我是一名学生，喜欢阅读。"
+        ],
+        "words": {
+          "heiße": {
+            "lemma": "heißen",
+            "pos": "动词",
+            "meaning": "名叫",
+            "note": "第一人称单数现在时。"
+          },
+          "wohne": {
+            "lemma": "wohnen",
+            "pos": "动词",
+            "meaning": "居住",
+            "note": "第一人称单数现在时。"
+          },
+          "studentin": {
+            "lemma": "Studentin",
+            "pos": "名词",
+            "meaning": "女学生",
+            "note": "以 -in 结尾。"
+          },
+          "gern": {
+            "lemma": "gern",
+            "pos": "副词",
+            "meaning": "喜欢",
+            "note": "表达偏好。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "法语“我住在里昂”是？",
+        "options": [
+          "Je suis à Lyon.",
+          "J'habite à Lyon.",
+          "Je m'appelle Lyon."
+        ],
+        "answer": 1,
+        "explain": "habiter 表示居住。"
+      }
+    },
+    {
+      "day": 2,
+      "theme": "日常与阅读",
+      "category": "literature",
+      "level": "A1",
+      "focus": "时间表达 · 现在时 · 从句动词位置",
+      "culture": "阅读可以成为日常生活的节奏。法语常说 le matin，德语常说 am Morgen。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Le matin, je lis quelques pages avant de travailler.",
+          "Le soir, je garde un moment pour la musique."
+        ],
+        "translations": [
+          "早晨，我在工作前读几页书。",
+          "晚上，我留出一点时间给音乐。"
+        ],
+        "words": {
+          "matin": {
+            "lemma": "matin",
+            "pos": "名词",
+            "meaning": "早晨",
+            "note": "le matin 表示每天早晨。"
+          },
+          "lis": {
+            "lemma": "lire",
+            "pos": "动词",
+            "meaning": "阅读",
+            "note": "第一人称单数现在时。"
+          },
+          "avant": {
+            "lemma": "avant",
+            "pos": "介词",
+            "meaning": "在……之前",
+            "note": "avant de + 不定式。"
+          },
+          "lecture": {
+            "lemma": "lecture",
+            "pos": "名词",
+            "meaning": "阅读",
+            "note": "阴性名词。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Am Morgen lese ich ein paar Seiten, bevor ich arbeite.",
+          "Am Abend nehme ich mir Zeit für Musik."
+        ],
+        "translations": [
+          "早晨，我在工作前读几页书。",
+          "晚上，我为音乐留出时间。"
+        ],
+        "words": {
+          "morgen": {
+            "lemma": "Morgen",
+            "pos": "名词",
+            "meaning": "早晨",
+            "note": "Am Morgen 是时间状语。"
+          },
+          "lese": {
+            "lemma": "lesen",
+            "pos": "动词",
+            "meaning": "阅读",
+            "note": "第一人称单数现在时。"
+          },
+          "bevor": {
+            "lemma": "bevor",
+            "pos": "连词",
+            "meaning": "在……之前",
+            "note": "从句变位动词放句末。"
+          },
+          "zeit": {
+            "lemma": "Zeit",
+            "pos": "名词",
+            "meaning": "时间",
+            "note": "阴性名词。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 bevor 引导从句时，变位动词通常放在哪里？",
+        "options": [
+          "句首",
+          "从句末尾",
+          "主句动词后"
+        ],
+        "answer": 1,
+        "explain": "bevor 引导从句，变位动词放在从句末尾。"
+      }
+    },
+    {
+      "day": 3,
+      "theme": "城市与公共空间",
+      "category": "history",
+      "level": "A1–A2",
+      "focus": "地点名词 · 介词 · 复数",
+      "culture": "欧洲城市广场常是市场、集会、节庆和日常交往的中心。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Dans une ville, les places relient les rues et les quartiers.",
+          "On y rencontre des habitants et des visiteurs."
+        ],
+        "translations": [
+          "在一座城市里，广场连接街道和街区。",
+          "人们在那里遇见居民和访客。"
+        ],
+        "words": {
+          "ville": {
+            "lemma": "ville",
+            "pos": "名词",
+            "meaning": "城市",
+            "note": "阴性名词。"
+          },
+          "places": {
+            "lemma": "place",
+            "pos": "名词",
+            "meaning": "广场",
+            "note": "阴性复数。"
+          },
+          "relient": {
+            "lemma": "relier",
+            "pos": "动词",
+            "meaning": "连接",
+            "note": "第三人称复数现在时。"
+          },
+          "quartiers": {
+            "lemma": "quartier",
+            "pos": "名词",
+            "meaning": "街区",
+            "note": "阳性复数。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "In einer Stadt verbinden Plätze Straßen und Viertel.",
+          "Dort begegnet man Bewohnern und Besuchern."
+        ],
+        "translations": [
+          "在一座城市里，广场连接街道和街区。",
+          "在那里，人们会遇见居民和访客。"
+        ],
+        "words": {
+          "stadt": {
+            "lemma": "Stadt",
+            "pos": "名词",
+            "meaning": "城市",
+            "note": "阴性名词。"
+          },
+          "plätze": {
+            "lemma": "Platz",
+            "pos": "名词",
+            "meaning": "广场",
+            "note": "阳性复数。"
+          },
+          "verbinden": {
+            "lemma": "verbinden",
+            "pos": "动词",
+            "meaning": "连接",
+            "note": "第三人称复数现在时。"
+          },
+          "man": {
+            "lemma": "man",
+            "pos": "代词",
+            "meaning": "人们",
+            "note": "泛指主语。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语静态地点 in einer Stadt 中，in 后通常使用哪一格？",
+        "options": [
+          "第二格",
+          "第三格",
+          "第四格"
+        ],
+        "answer": 1,
+        "explain": "静态位置通常使用第三格。"
+      }
+    },
+    {
+      "day": 4,
+      "theme": "饮食与咖啡馆",
+      "category": "society",
+      "level": "A1",
+      "focus": "点餐表达 · 冠词 · 礼貌语气",
+      "culture": "咖啡馆也是阅读、写作、讨论和观察城市生活的公共空间。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Au café, je commande un thé et un morceau de pain.",
+          "Je prends le temps de regarder la rue."
+        ],
+        "translations": [
+          "在咖啡馆，我点一杯茶和一块面包。",
+          "我花时间看看街道。"
+        ],
+        "words": {
+          "café": {
+            "lemma": "café",
+            "pos": "名词",
+            "meaning": "咖啡馆",
+            "note": "au = à + le。"
+          },
+          "commande": {
+            "lemma": "commander",
+            "pos": "动词",
+            "meaning": "点餐",
+            "note": "第一人称单数现在时。"
+          },
+          "thé": {
+            "lemma": "thé",
+            "pos": "名词",
+            "meaning": "茶",
+            "note": "阳性名词。"
+          },
+          "morceau": {
+            "lemma": "morceau",
+            "pos": "名词",
+            "meaning": "一块",
+            "note": "un morceau de。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Im Café bestelle ich einen Tee und ein Stück Brot.",
+          "Ich nehme mir Zeit, die Straße zu beobachten."
+        ],
+        "translations": [
+          "在咖啡馆，我点一杯茶和一块面包。",
+          "我花时间观察街道。"
+        ],
+        "words": {
+          "im": {
+            "lemma": "in dem",
+            "pos": "介词缩合",
+            "meaning": "在……里面",
+            "note": "im = in + dem。"
+          },
+          "bestelle": {
+            "lemma": "bestellen",
+            "pos": "动词",
+            "meaning": "点餐",
+            "note": "第一人称单数现在时。"
+          },
+          "einen": {
+            "lemma": "ein",
+            "pos": "冠词",
+            "meaning": "一个（阳性第四格）",
+            "note": "直接宾语。"
+          },
+          "stück": {
+            "lemma": "Stück",
+            "pos": "名词",
+            "meaning": "块；件",
+            "note": "ein Stück Brot。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 einen Tee 中为什么使用 einen？",
+        "options": [
+          "Tee 是阴性名词",
+          "直接宾语使用第四格",
+          "因为 im 支配第四格"
+        ],
+        "answer": 1,
+        "explain": "bestellen 的直接宾语使用第四格。"
+      }
+    },
+    {
+      "day": 5,
+      "theme": "家庭与居所",
+      "category": "society",
+      "level": "A1–A2",
+      "focus": "所有格 · 反身结构 · 时间表达",
+      "culture": "家庭聚餐是维系关系的日常仪式。se retrouver 与 sich treffen 都可表达相聚。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Ma famille aime se retrouver à la maison le dimanche.",
+          "Nous partageons un repas et parlons de la semaine."
+        ],
+        "translations": [
+          "我的家人喜欢在星期天聚在家里。",
+          "我们一起吃饭，谈论这一周。"
+        ],
+        "words": {
+          "famille": {
+            "lemma": "famille",
+            "pos": "名词",
+            "meaning": "家庭",
+            "note": "阴性集合名词。"
+          },
+          "retrouver": {
+            "lemma": "se retrouver",
+            "pos": "动词",
+            "meaning": "相聚",
+            "note": "自反形式。"
+          },
+          "dimanche": {
+            "lemma": "dimanche",
+            "pos": "名词",
+            "meaning": "星期日",
+            "note": "le dimanche 表示每逢星期日。"
+          },
+          "partageons": {
+            "lemma": "partager",
+            "pos": "动词",
+            "meaning": "分享",
+            "note": "第一人称复数。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Meine Familie trifft sich sonntags gern zu Hause.",
+          "Wir teilen eine Mahlzeit und sprechen über die Woche."
+        ],
+        "translations": [
+          "我的家人喜欢在星期天聚在家里。",
+          "我们分享一餐，并谈论这一周。"
+        ],
+        "words": {
+          "familie": {
+            "lemma": "Familie",
+            "pos": "名词",
+            "meaning": "家庭",
+            "note": "阴性名词。"
+          },
+          "trifft": {
+            "lemma": "sich treffen",
+            "pos": "动词",
+            "meaning": "相聚",
+            "note": "反身结构。"
+          },
+          "sonntags": {
+            "lemma": "sonntags",
+            "pos": "副词",
+            "meaning": "每逢星期日",
+            "note": "-s 构成周期副词。"
+          },
+          "hause": {
+            "lemma": "Haus",
+            "pos": "名词",
+            "meaning": "家",
+            "note": "zu Hause = 在家。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 zu Hause 的意思是？",
+        "options": [
+          "去家里",
+          "在家",
+          "房子旁边"
+        ],
+        "answer": 1,
+        "explain": "zu Hause 是“在家”；nach Hause 是“回家”。"
+      }
+    },
+    {
+      "day": 6,
+      "theme": "时间与记忆",
+      "category": "philosophy",
+      "level": "A2",
+      "focus": "抽象名词 · 转折连词 · 现在时",
+      "culture": "日历记录可计量的时间，个人记忆却带有选择性与情感。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Le calendrier organise le temps, mais il ne contient pas nos souvenirs.",
+          "Un souvenir peut changer de sens avec les années."
+        ],
+        "translations": [
+          "日历安排时间，但它并不包含我们的记忆。",
+          "一段记忆会随着岁月改变意义。"
+        ],
+        "words": {
+          "calendrier": {
+            "lemma": "calendrier",
+            "pos": "名词",
+            "meaning": "日历",
+            "note": "阳性名词。"
+          },
+          "organise": {
+            "lemma": "organiser",
+            "pos": "动词",
+            "meaning": "安排",
+            "note": "第三人称单数。"
+          },
+          "souvenirs": {
+            "lemma": "souvenir",
+            "pos": "名词",
+            "meaning": "回忆",
+            "note": "阳性复数。"
+          },
+          "sens": {
+            "lemma": "sens",
+            "pos": "名词",
+            "meaning": "意义",
+            "note": "阳性名词。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Der Kalender ordnet die Zeit, aber er enthält nicht unsere Erinnerungen.",
+          "Eine Erinnerung kann sich im Laufe der Jahre verändern."
+        ],
+        "translations": [
+          "日历安排时间，但它并不包含我们的记忆。",
+          "一段记忆会随着岁月发生变化。"
+        ],
+        "words": {
+          "kalender": {
+            "lemma": "Kalender",
+            "pos": "名词",
+            "meaning": "日历",
+            "note": "阳性名词。"
+          },
+          "ordnet": {
+            "lemma": "ordnen",
+            "pos": "动词",
+            "meaning": "安排",
+            "note": "第三人称单数。"
+          },
+          "enthält": {
+            "lemma": "enthalten",
+            "pos": "动词",
+            "meaning": "包含",
+            "note": "第三人称单数。"
+          },
+          "erinnerung": {
+            "lemma": "Erinnerung",
+            "pos": "名词",
+            "meaning": "记忆",
+            "note": "阴性名词。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语情态动词 kann 后的实义动词通常放在哪里？",
+        "options": [
+          "句首",
+          "句末不定式",
+          "紧跟并变位"
+        ],
+        "answer": 1,
+        "explain": "情态动词构成句框，实义动词不定式位于句末。"
+      }
+    },
+    {
+      "day": 7,
+      "theme": "旅行与观察",
+      "category": "history",
+      "level": "A2",
+      "focus": "目的表达 · 不定式结构 · 文化观察",
+      "culture": "旅行也是比较文化的方式。观察饮食、时间观念和公共空间，可以理解不同生活方式。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Nous voyageons pour découvrir d'autres façons de vivre.",
+          "Dans chaque lieu, nous apprenons à regarder autrement."
+        ],
+        "translations": [
+          "我们旅行，是为了发现其他生活方式。",
+          "在每一个地方，我们学习以不同方式观察。"
+        ],
+        "words": {
+          "voyageons": {
+            "lemma": "voyager",
+            "pos": "动词",
+            "meaning": "旅行",
+            "note": "第一人称复数。"
+          },
+          "pour": {
+            "lemma": "pour",
+            "pos": "介词",
+            "meaning": "为了",
+            "note": "pour + 不定式表达目的。"
+          },
+          "découvrir": {
+            "lemma": "découvrir",
+            "pos": "动词",
+            "meaning": "发现",
+            "note": "不定式。"
+          },
+          "autrement": {
+            "lemma": "autrement",
+            "pos": "副词",
+            "meaning": "以不同方式",
+            "note": "方式副词。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Wir reisen, um andere Lebensweisen kennenzulernen.",
+          "An jedem Ort lernen wir, anders zu sehen."
+        ],
+        "translations": [
+          "我们旅行，是为了认识其他生活方式。",
+          "在每一个地方，我们学习以不同方式观看。"
+        ],
+        "words": {
+          "reisen": {
+            "lemma": "reisen",
+            "pos": "动词",
+            "meaning": "旅行",
+            "note": "第一人称复数。"
+          },
+          "um": {
+            "lemma": "um",
+            "pos": "结构词",
+            "meaning": "为了",
+            "note": "um ... zu 表目的。"
+          },
+          "lebensweisen": {
+            "lemma": "Lebensweise",
+            "pos": "名词",
+            "meaning": "生活方式",
+            "note": "阴性复数。"
+          },
+          "kennenzulernen": {
+            "lemma": "kennenlernen",
+            "pos": "动词",
+            "meaning": "了解",
+            "note": "zu 插入可分动词。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 um ... zu 结构通常表达什么？",
+        "options": [
+          "原因",
+          "目的",
+          "过去时间"
+        ],
+        "answer": 1,
+        "explain": "um ... zu + 不定式表示目的。"
+      }
+    },
+    {
+      "day": 8,
+      "theme": "文学与故事",
+      "category": "literature",
+      "level": "A2",
+      "focus": "不定式结构 · 人物与叙事",
+      "culture": "小说让读者进入陌生人的内心世界。人物既推动情节，也呈现一个时代的价值观。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Un roman nous permet d'entrer dans la vie d'un autre.",
+          "Les personnages montrent des choix et des émotions."
+        ],
+        "translations": [
+          "一部小说让我们得以进入另一个人的生活。",
+          "人物展示不同的选择与情感。"
+        ],
+        "words": {
+          "roman": {
+            "lemma": "roman",
+            "pos": "名词",
+            "meaning": "小说",
+            "note": "阳性名词。"
+          },
+          "permet": {
+            "lemma": "permettre",
+            "pos": "动词",
+            "meaning": "使得",
+            "note": "permettre à quelqu'un de。"
+          },
+          "entrer": {
+            "lemma": "entrer",
+            "pos": "动词",
+            "meaning": "进入",
+            "note": "不定式。"
+          },
+          "personnages": {
+            "lemma": "personnage",
+            "pos": "名词",
+            "meaning": "人物",
+            "note": "阳性复数。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Ein Roman lässt uns am Leben eines anderen Menschen teilhaben.",
+          "Die Figuren zeigen Entscheidungen und Gefühle."
+        ],
+        "translations": [
+          "一部小说让我们参与另一个人的生活。",
+          "人物展示不同的决定与情感。"
+        ],
+        "words": {
+          "roman": {
+            "lemma": "Roman",
+            "pos": "名词",
+            "meaning": "小说",
+            "note": "阳性名词。"
+          },
+          "lässt": {
+            "lemma": "lassen",
+            "pos": "动词",
+            "meaning": "让；使",
+            "note": "常接不定式。"
+          },
+          "leben": {
+            "lemma": "Leben",
+            "pos": "名词",
+            "meaning": "生活",
+            "note": "中性名词。"
+          },
+          "figuren": {
+            "lemma": "Figur",
+            "pos": "名词",
+            "meaning": "人物",
+            "note": "阴性复数。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "法语 permettre 的常见结构是？",
+        "options": [
+          "permettre à quelqu'un de faire",
+          "permettre quelqu'un faire",
+          "permettre de quelqu'un"
+        ],
+        "answer": 0,
+        "explain": "常见结构为 permettre à quelqu'un de + 不定式。"
+      }
+    },
+    {
+      "day": 9,
+      "theme": "哲学与自由",
+      "category": "philosophy",
+      "level": "A2",
+      "focus": "抽象概念 · 情态表达 · 观点讨论",
+      "culture": "法国启蒙思想与德国哲学都重视自由，但讨论路径不同。思考自由是否也包含责任与自我约束。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "La liberté suppose aussi la responsabilité.",
+          "Une personne libre peut choisir, mais elle doit réfléchir aux conséquences."
+        ],
+        "translations": [
+          "自由也意味着责任。",
+          "一个自由的人能够选择，但也必须思考后果。"
+        ],
+        "words": {
+          "liberté": {
+            "lemma": "liberté",
+            "pos": "名词",
+            "meaning": "自由",
+            "note": "阴性抽象名词。"
+          },
+          "suppose": {
+            "lemma": "supposer",
+            "pos": "动词",
+            "meaning": "意味着",
+            "note": "第三人称单数。"
+          },
+          "responsabilité": {
+            "lemma": "responsabilité",
+            "pos": "名词",
+            "meaning": "责任",
+            "note": "阴性抽象名词。"
+          },
+          "conséquences": {
+            "lemma": "conséquence",
+            "pos": "名词",
+            "meaning": "后果",
+            "note": "阴性复数。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Freiheit bedeutet auch Verantwortung.",
+          "Ein freier Mensch kann wählen, muss aber über die Folgen nachdenken."
+        ],
+        "translations": [
+          "自由也意味着责任。",
+          "一个自由的人能够选择，但必须思考后果。"
+        ],
+        "words": {
+          "freiheit": {
+            "lemma": "Freiheit",
+            "pos": "名词",
+            "meaning": "自由",
+            "note": "阴性抽象名词。"
+          },
+          "bedeutet": {
+            "lemma": "bedeuten",
+            "pos": "动词",
+            "meaning": "意味着",
+            "note": "第三人称单数。"
+          },
+          "verantwortung": {
+            "lemma": "Verantwortung",
+            "pos": "名词",
+            "meaning": "责任",
+            "note": "阴性抽象名词。"
+          },
+          "nachdenken": {
+            "lemma": "nachdenken",
+            "pos": "动词",
+            "meaning": "思考",
+            "note": "nachdenken über + 第四格。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 nachdenken über 后面通常接什么格？",
+        "options": [
+          "第一格",
+          "第三格",
+          "第四格"
+        ],
+        "answer": 2,
+        "explain": "nachdenken über etwas 中 über 通常接第四格。"
+      }
+    },
+    {
+      "day": 10,
+      "theme": "历史与现代性",
+      "category": "history",
+      "level": "A2",
+      "focus": "过去与现在 · 目的结构 · 抽象词汇",
+      "culture": "历史不仅是年代，也是理解制度、城市、语言和观念如何形成。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "L'histoire étudie le passé pour mieux comprendre le présent.",
+          "Chaque époque laisse des traces dans les villes."
+        ],
+        "translations": [
+          "历史研究过去，以便更好地理解现在。",
+          "每个时代都会在城市中留下痕迹。"
+        ],
+        "words": {
+          "histoire": {
+            "lemma": "histoire",
+            "pos": "名词",
+            "meaning": "历史",
+            "note": "阴性名词。"
+          },
+          "étudie": {
+            "lemma": "étudier",
+            "pos": "动词",
+            "meaning": "研究",
+            "note": "第三人称单数。"
+          },
+          "passé": {
+            "lemma": "passé",
+            "pos": "名词",
+            "meaning": "过去",
+            "note": "le passé。"
+          },
+          "présent": {
+            "lemma": "présent",
+            "pos": "名词",
+            "meaning": "现在",
+            "note": "le présent。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Die Geschichte untersucht die Vergangenheit, um die Gegenwart besser zu verstehen.",
+          "Jede Epoche hinterlässt Spuren in Städten."
+        ],
+        "translations": [
+          "历史研究过去，以便更好地理解现在。",
+          "每个时代都会在城市中留下痕迹。"
+        ],
+        "words": {
+          "geschichte": {
+            "lemma": "Geschichte",
+            "pos": "名词",
+            "meaning": "历史",
+            "note": "阴性名词。"
+          },
+          "vergangenheit": {
+            "lemma": "Vergangenheit",
+            "pos": "名词",
+            "meaning": "过去",
+            "note": "阴性名词。"
+          },
+          "gegenwart": {
+            "lemma": "Gegenwart",
+            "pos": "名词",
+            "meaning": "现在",
+            "note": "阴性名词。"
+          },
+          "epoche": {
+            "lemma": "Epoche",
+            "pos": "名词",
+            "meaning": "时代",
+            "note": "阴性名词。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "法语 pour mieux comprendre le présent 中，pour 表示什么？",
+        "options": [
+          "地点",
+          "目的",
+          "对比"
+        ],
+        "answer": 1,
+        "explain": "pour + 不定式表达目的。"
+      }
+    },
+    {
+      "day": 11,
+      "theme": "艺术与观看",
+      "category": "art",
+      "level": "A2",
+      "focus": "感知动词 · 视觉词汇 · 形容词",
+      "culture": "观看艺术并非被动接收图像。构图、色彩、光线和材料影响观者的解释。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Une œuvre d'art nous apprend à regarder autrement.",
+          "La couleur, la lumière et la forme changent notre perception."
+        ],
+        "translations": [
+          "一件艺术作品教会我们以不同方式观看。",
+          "色彩、光线和形式改变我们的感知。"
+        ],
+        "words": {
+          "œuvre": {
+            "lemma": "œuvre",
+            "pos": "名词",
+            "meaning": "作品",
+            "note": "阴性名词。"
+          },
+          "apprend": {
+            "lemma": "apprendre",
+            "pos": "动词",
+            "meaning": "教会",
+            "note": "第三人称单数。"
+          },
+          "lumière": {
+            "lemma": "lumière",
+            "pos": "名词",
+            "meaning": "光线",
+            "note": "阴性名词。"
+          },
+          "perception": {
+            "lemma": "perception",
+            "pos": "名词",
+            "meaning": "感知",
+            "note": "阴性抽象名词。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Ein Kunstwerk lehrt uns, anders zu sehen.",
+          "Farbe, Licht und Form verändern unsere Wahrnehmung."
+        ],
+        "translations": [
+          "一件艺术作品教会我们以不同方式观看。",
+          "色彩、光线和形式改变我们的感知。"
+        ],
+        "words": {
+          "kunstwerk": {
+            "lemma": "Kunstwerk",
+            "pos": "名词",
+            "meaning": "艺术作品",
+            "note": "中性名词。"
+          },
+          "lehrt": {
+            "lemma": "lehren",
+            "pos": "动词",
+            "meaning": "教",
+            "note": "第三人称单数。"
+          },
+          "anders": {
+            "lemma": "anders",
+            "pos": "副词",
+            "meaning": "不同地",
+            "note": "修饰 sehen。"
+          },
+          "wahrnehmung": {
+            "lemma": "Wahrnehmung",
+            "pos": "名词",
+            "meaning": "感知",
+            "note": "阴性抽象名词。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 Kunstwerk 的词性是？",
+        "options": [
+          "阳性",
+          "阴性",
+          "中性"
+        ],
+        "answer": 2,
+        "explain": "Werk 是中性名词，Kunstwerk 也为中性。"
+      }
+    },
+    {
+      "day": 12,
+      "theme": "社会与共同体",
+      "category": "society",
+      "level": "A2",
+      "focus": "抽象主语 · 形成表达 · 复数",
+      "culture": "社会依赖共同规则、制度与信任。法语 se construire 和德语 entstehen 都能描述形成过程。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "La société se construit par des règles et des relations.",
+          "Les institutions organisent une partie de la vie commune."
+        ],
+        "translations": [
+          "社会通过规则和关系建构起来。",
+          "制度组织着共同生活的一部分。"
+        ],
+        "words": {
+          "société": {
+            "lemma": "société",
+            "pos": "名词",
+            "meaning": "社会",
+            "note": "阴性抽象名词。"
+          },
+          "construit": {
+            "lemma": "construire",
+            "pos": "动词",
+            "meaning": "构建",
+            "note": "se construire 表示形成。"
+          },
+          "règles": {
+            "lemma": "règle",
+            "pos": "名词",
+            "meaning": "规则",
+            "note": "阴性复数。"
+          },
+          "relations": {
+            "lemma": "relation",
+            "pos": "名词",
+            "meaning": "关系",
+            "note": "阴性复数。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Eine Gesellschaft entsteht durch Regeln und Beziehungen.",
+          "Institutionen organisieren einen Teil des gemeinsamen Lebens."
+        ],
+        "translations": [
+          "一个社会通过规则和关系形成。",
+          "制度组织着共同生活的一部分。"
+        ],
+        "words": {
+          "gesellschaft": {
+            "lemma": "Gesellschaft",
+            "pos": "名词",
+            "meaning": "社会",
+            "note": "阴性名词。"
+          },
+          "entsteht": {
+            "lemma": "entstehen",
+            "pos": "动词",
+            "meaning": "形成",
+            "note": "第三人称单数。"
+          },
+          "durch": {
+            "lemma": "durch",
+            "pos": "介词",
+            "meaning": "通过",
+            "note": "通常接第四格。"
+          },
+          "beziehungen": {
+            "lemma": "Beziehung",
+            "pos": "名词",
+            "meaning": "关系",
+            "note": "阴性复数。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 durch 通常要求后面的名词使用哪一格？",
+        "options": [
+          "第一格",
+          "第三格",
+          "第四格"
+        ],
+        "answer": 2,
+        "explain": "durch 是固定支配第四格的介词。"
+      }
+    },
+    {
+      "day": 13,
+      "theme": "教育与知识",
+      "category": "philosophy",
+      "level": "A2",
+      "focus": "不定式作主语 · 抽象名词 · 观点表达",
+      "culture": "启蒙运动以来，教育与知识常被视为个人自主和社会进步的条件。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Apprendre, c'est changer sa manière de comprendre le monde.",
+          "La connaissance grandit lorsque nous posons de bonnes questions."
+        ],
+        "translations": [
+          "学习，就是改变自己理解世界的方式。",
+          "当我们提出好问题时，知识便会增长。"
+        ],
+        "words": {
+          "apprendre": {
+            "lemma": "apprendre",
+            "pos": "动词",
+            "meaning": "学习",
+            "note": "不定式可作主语。"
+          },
+          "manière": {
+            "lemma": "manière",
+            "pos": "名词",
+            "meaning": "方式",
+            "note": "manière de + 不定式。"
+          },
+          "connaissance": {
+            "lemma": "connaissance",
+            "pos": "名词",
+            "meaning": "知识",
+            "note": "阴性名词。"
+          },
+          "questions": {
+            "lemma": "question",
+            "pos": "名词",
+            "meaning": "问题",
+            "note": "阴性复数。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "Lernen bedeutet, die eigene Sicht auf die Welt zu verändern.",
+          "Wissen wächst, wenn wir gute Fragen stellen."
+        ],
+        "translations": [
+          "学习意味着改变自己看待世界的视角。",
+          "当我们提出好问题时，知识便会增长。"
+        ],
+        "words": {
+          "lernen": {
+            "lemma": "lernen",
+            "pos": "名词化动词",
+            "meaning": "学习",
+            "note": "句首大写的 Lernen 作主语。"
+          },
+          "sicht": {
+            "lemma": "Sicht",
+            "pos": "名词",
+            "meaning": "视角",
+            "note": "阴性名词。"
+          },
+          "wissen": {
+            "lemma": "Wissen",
+            "pos": "名词",
+            "meaning": "知识",
+            "note": "中性抽象名词。"
+          },
+          "wenn": {
+            "lemma": "wenn",
+            "pos": "连词",
+            "meaning": "当；如果",
+            "note": "从句变位动词放末尾。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "德语 wenn 引导从句时，变位动词通常位于哪里？",
+        "options": [
+          "从句末尾",
+          "从句开头",
+          "主句之后"
+        ],
+        "answer": 0,
+        "explain": "wenn 引导从属从句，变位动词放在从句末尾。"
+      }
+    },
+    {
+      "day": 14,
+      "theme": "综合阅读：语言与思维",
+      "category": "literature",
+      "level": "A2",
+      "focus": "综合复习 · 语言比较 · 个人表达",
+      "culture": "两周学习的核心是注意语言如何组织经验。下一阶段可从 A2 分级短文进入文学、哲学与历史原文导读。",
+      "minutes": 30,
+      "fr": {
+        "title": "Français",
+        "sentences": [
+          "Lire dans une autre langue, c'est découvrir une autre manière de penser.",
+          "Les mots ne décrivent pas seulement le monde ; ils orientent notre regard."
+        ],
+        "translations": [
+          "用另一种语言阅读，就是发现另一种思考方式。",
+          "词语不只是描述世界；它们也引导我们的目光。"
+        ],
+        "words": {
+          "langue": {
+            "lemma": "langue",
+            "pos": "名词",
+            "meaning": "语言",
+            "note": "阴性名词。"
+          },
+          "découvrir": {
+            "lemma": "découvrir",
+            "pos": "动词",
+            "meaning": "发现",
+            "note": "不定式。"
+          },
+          "penser": {
+            "lemma": "penser",
+            "pos": "动词",
+            "meaning": "思考",
+            "note": "不定式。"
+          },
+          "regard": {
+            "lemma": "regard",
+            "pos": "名词",
+            "meaning": "目光；看法",
+            "note": "阳性名词。"
+          }
+        }
+      },
+      "de": {
+        "title": "Deutsch",
+        "sentences": [
+          "In einer anderen Sprache zu lesen heißt, eine andere Art zu denken zu entdecken.",
+          "Wörter beschreiben nicht nur die Welt; sie lenken unseren Blick."
+        ],
+        "translations": [
+          "用另一种语言阅读，就是发现另一种思考方式。",
+          "词语不只是描述世界；它们也引导我们的目光。"
+        ],
+        "words": {
+          "sprache": {
+            "lemma": "Sprache",
+            "pos": "名词",
+            "meaning": "语言",
+            "note": "阴性名词。"
+          },
+          "lesen": {
+            "lemma": "lesen",
+            "pos": "动词",
+            "meaning": "阅读",
+            "note": "zu lesen 是带 zu 的不定式。"
+          },
+          "wörter": {
+            "lemma": "Wort",
+            "pos": "名词",
+            "meaning": "词语",
+            "note": "复数形式。"
+          },
+          "blick": {
+            "lemma": "Blick",
+            "pos": "名词",
+            "meaning": "目光；视角",
+            "note": "阳性名词。"
+          }
+        }
+      },
+      "question": {
+        "prompt": "这套课程最强调什么？",
+        "options": [
+          "只记忆单词表",
+          "通过主题对照阅读理解语言与文化",
+          "优先训练口语速度"
+        ],
+        "answer": 1,
+        "explain": "核心是同主题法德对照阅读，兼顾语言形式与文化理解。"
+      }
+    }
+  ]
+}
