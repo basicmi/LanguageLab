@@ -1,11 +1,73 @@
+import {normalizeTerm,makeVocabularyCard,gradeCard,dueCards,searchVocabulary} from "./vocabulary-core.js";
 (()=>{"use strict";
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const K={progress:"languagelab:v1.1:progress",notes:"languagelab:v1.1:notes",day:"languagelab:v1.1:day"};
+const K={progress:"languagelab:v1.1:progress",notes:"languagelab:v1.1:notes",day:"languagelab:v1.1:day",vocabulary:"languagelab:v1.3:vocabulary"};
 const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
-const S={lessons:[],categories:[],day:Math.min(14,Math.max(1,Number(localStorage.getItem(K.day))||1)),view:"dashboard",mode:"both",showTranslations:true,expanded:{},progress:read(K.progress,{}),notes:read(K.notes,{}),install:null};
+const S={lessons:[],categories:[],day:Math.min(14,Math.max(1,Number(localStorage.getItem(K.day))||1)),view:"dashboard",mode:"both",showTranslations:true,expanded:{},progress:read(K.progress,{}),notes:read(K.notes,{}),vocabulary:read(K.vocabulary,[]),vocabFilter:"all",vocabQuery:"",reviewMode:false,reviewId:null,revealed:false,selectedWord:null,install:null};
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=v=>String(v).toLocaleLowerCase().replace(/[.,!?;:()[\]{}«»“”"’‘]/g,"").normalize("NFC");
 const current=()=>S.lessons.find(x=>x.day===S.day)||S.lessons[0],done=()=>Object.values(S.progress).filter(Boolean).length;
+
+function persistVocabulary(){localStorage.setItem(K.vocabulary,JSON.stringify(S.vocabulary))}
+function resolveWord(w,l,x=current()){
+ const key=norm(w),tail=key.includes("'")?key.split("'").pop():key;
+ for(const lesson of S.lessons){
+  const dict=lesson[l]?.words||{};
+  const entry=dict[key]||dict[tail]||Object.values(dict).find(v=>norm(v.lemma)===key||norm(v.lemma)===tail);
+  if(entry)return {entry,day:lesson.day};
+ }
+ return {entry:{lemma:w,meaning:"",pos:"",note:""},day:x?.day||S.day};
+}
+function saveSelectedWord(){
+ const selected=S.selectedWord;if(!selected)return;
+ const {word,lang,entry,day}=selected,card=makeVocabularyCard({lang,word,entry,day,sentence:(S.lessons.find(x=>x.day===day)?.[lang]?.sentences||[]).find(v=>v.includes(word))||""});
+ const old=S.vocabulary.find(v=>v.id===card.id);
+ if(old){old.surface=word;old.meaning=entry.meaning||old.meaning;old.pos=entry.pos||old.pos;old.note=entry.note||old.note;old.morphology=entry.morphology||old.morphology;persistVocabulary();toast("这个词已在词汇本中")}
+ else{S.vocabulary.push(card);persistVocabulary();toast("已加入个人词汇本")}
+ showWord(word,lang,current());
+}
+function removeVocabulary(id){
+ S.vocabulary=S.vocabulary.filter(v=>v.id!==id);persistVocabulary();
+ if(S.reviewId===id){S.reviewMode=false;S.reviewId=null;S.revealed=false}
+ toast("已从词汇本移除");vocabulary();
+}
+function dateLabel(value){
+ const delta=Date.parse(value)-Date.now();
+ if(delta<=0)return "待复习";
+ const days=Math.ceil(delta/86400000);
+ if(days===1)return "明天复习";
+ return days+" 天后复习";
+}
+function vocabularyList(){
+ const list=searchVocabulary(S.vocabulary,S.vocabQuery,S.vocabFilter),due=new Set(dueCards(S.vocabulary).map(v=>v.id));
+ $("#vocab-list").innerHTML=list.length?list.map(v=>'<article class="vocab-row"><div class="vocab-word-main"><span class="vocab-lang '+v.lang+'">'+(v.lang==="fr"?"FR":"DE")+'</span><div><strong>'+esc(v.surface||v.lemma)+'</strong><small>'+esc(v.lemma)+(v.meaning?' · '+esc(v.meaning):' · 待补充词义')+'</small></div></div><div class="vocab-row-meta"><span class="'+(due.has(v.id)?"due-label":"future-label")+'">'+dateLabel(v.dueAt)+'</span><span>复习 '+(v.reviews||0)+' 次</span></div><div class="vocab-row-actions"><button class="button quiet" data-review-card="'+esc(v.id)+'">复习</button><button class="icon-button" aria-label="删除词汇" data-remove-card="'+esc(v.id)+'">×</button></div></article>').join(""):'<div class="empty-vocab"><strong>'+(S.vocabulary.length?"没有找到匹配词汇":"词汇本还是空的")+'</strong><p>'+(S.vocabulary.length?"试试其他搜索词或切换语言筛选。":"在课程中点击单词并收藏，或使用下方表单手动添加。")+'</p></div>';
+}
+function reviewScreen(){
+ const card=S.vocabulary.find(v=>v.id===S.reviewId);
+ if(!card){S.reviewMode=false;S.reviewId=null;return vocabulary()}
+ const due=dueCards(S.vocabulary).length;
+ $("#view-container").innerHTML='<div class="page-heading"><div><div class="kicker">SPACED REPETITION · '+(card.lang==="fr"?"FRANÇAIS":"DEUTSCH")+'</div><h2>词汇复习</h2><p>先回忆，再揭晓。根据实际掌握程度安排下一次复习。</p></div><button class="button quiet" data-exit-review>退出复习</button></div><div class="review-progress"><span>当前词条</span><strong>'+esc(card.lemma)+'</strong><span>词汇本共 '+S.vocabulary.length+' 个 · 当前到期 '+due+' 个</span></div><section class="review-card"><div class="review-language">'+(card.lang==="fr"?"法语 · FRANÇAIS":"德语 · DEUTSCH")+'</div><div class="review-prompt">'+esc(card.surface||card.lemma)+'</div><div class="review-lemma">'+(card.surface!==card.lemma?"词元："+esc(card.lemma):"先回忆它的意思")+'</div>'+(S.revealed?'<div class="review-answer"><strong>'+(card.meaning?esc(card.meaning):"尚未填写释义")+'</strong><p>'+esc(card.pos||"")+(card.note?" · "+esc(card.note):"")+'</p>'+(card.morphology?.features?.length?'<div class="morph-tags">'+card.morphology.features.map(f=>'<span class="morph-tag">'+esc(f)+'</span>').join("")+'</div>':'')+(card.example?'<div class="review-example"><span>原句</span>'+esc(card.example)+'</div>':'')+'</div>':'<button class="button reveal-button" data-reveal>显示答案</button>')+'</section>'+(S.revealed?'<div class="grade-heading">你对这个词的掌握程度如何？</div><div class="grade-grid"><button data-grade="again"><strong>重来</strong><small>10 分钟后</small></button><button data-grade="hard"><strong>困难</strong><small>1 天后</small></button><button data-grade="good"><strong>记住了</strong><small>按间隔复习</small></button><button data-grade="easy"><strong>很容易</strong><small>延长间隔</small></button></div>':'<p class="review-hint">提示：不要急着翻答案，先尝试回忆词义、词性和一个使用场景。</p>');
+}
+function startReview(id=null){
+ const card=id?S.vocabulary.find(v=>v.id===id):dueCards(S.vocabulary)[0];
+ if(!card){toast("目前没有到期词汇");return}
+ S.reviewMode=true;S.reviewId=card.id;S.revealed=false;S.view="vocabulary";
+ $(".nav-button").forEach(b=>b.classList.toggle("active",b.dataset.view==="vocabulary"));reviewScreen();window.scrollTo({top:0,behavior:"smooth"});
+}
+function gradeCurrent(grade){
+ const card=S.vocabulary.find(v=>v.id===S.reviewId);if(!card)return;
+ const updated=gradeCard(card,grade);S.vocabulary=S.vocabulary.map(v=>v.id===card.id?updated:v);persistVocabulary();
+ const next=dueCards(S.vocabulary)[0];
+ if(next){S.reviewId=next.id;S.revealed=false;reviewScreen()}
+ else{S.reviewMode=false;S.reviewId=null;S.revealed=false;vocabulary();toast("本轮到期词汇已复习完毕")}
+}
+function vocabulary(){
+ if(S.reviewMode)return reviewScreen();
+ const due=dueCards(S.vocabulary),fr=S.vocabulary.filter(v=>v.lang==="fr").length,de=S.vocabulary.filter(v=>v.lang==="de").length;
+ $("#view-container").innerHTML='<div class="page-heading"><div><div class="kicker">YOUR PERSONAL WORD BANK</div><h2>个人词汇本</h2><p>把阅读中遇见的词，变成可以长期积累的个人知识。</p></div><button class="button" '+(!due.length?'disabled':'')+' data-start-review>开始复习 · '+due.length+'</button></div><div class="stats-grid vocab-stats"><div class="stat-card"><span>收藏词汇</span><strong>'+S.vocabulary.length+'</strong></div><div class="stat-card"><span>今日待复习</span><strong>'+due.length+'</strong></div><div class="stat-card"><span>法语 / 德语</span><strong>'+fr+' / '+de+'</strong></div></div><div class="vocab-toolbar"><input id="vocab-search" type="search" placeholder="搜索单词、词元或释义" value="'+esc(S.vocabQuery)+'"><div class="vocab-filters"><button data-vocab-filter="all" class="'+(S.vocabFilter==="all"?"active":"")+'">全部</button><button data-vocab-filter="fr" class="'+(S.vocabFilter==="fr"?"active":"")+'">法语</button><button data-vocab-filter="de" class="'+(S.vocabFilter==="de"?"active":"")+'">德语</button></div></div><div id="vocab-list" class="vocab-list"></div><details class="manual-word-details"><summary>＋ 手动添加词汇</summary><form id="manual-word-form" class="manual-word-form"><label>语言<select name="lang"><option value="fr">法语 Français</option><option value="de">德语 Deutsch</option></select></label><label>单词 / 词组<input name="word" required maxlength="80" placeholder="例如：la liberté / die Freiheit"></label><label>中文释义<input name="meaning" maxlength="160" placeholder="输入自己的理解"></label><label>记忆提示<textarea name="note" rows="2" maxlength="500" placeholder="词性、搭配、例句或联想"></textarea></label><button class="button" type="submit">加入词汇本</button></form></details><p class="vocab-privacy">所有词汇、复习记录和个人释义仅保存在当前浏览器，可在「学习记录」中导出备份。</p>';
+ vocabularyList();
+}
+
 function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2100)}
 function sidebar(){$("#sidebar-progress").textContent=done()+" / 14";$("#sidebar-progress-bar").style.width=(done()/14*100)+"%";$("#lesson-list").innerHTML=S.lessons.map(x=>'<button class="lesson-link '+(x.day===S.day?"active":"")+'" data-day="'+x.day+'"><span class="lesson-number">'+String(x.day).padStart(2,"0")+'</span><span class="lesson-name">'+esc(x.theme)+'</span><span class="done-mark">'+(S.progress[x.day]?"✓":"")+"</span></button>").join("")}
 function setView(v){S.view=v;$$(".nav-button").forEach(b=>b.classList.toggle("active",b.dataset.view===v));render()}
