@@ -1,7 +1,7 @@
 {
   "name": "LanguageLab — Language & Culture Laboratory",
   "short_name": "LanguageLab",
-  "description": "法语与德语逐句对照阅读、个人词汇积累与间隔复习，探索欧洲文化。",
+  "description": "法语与德语主题阅读、个人词汇积累、自适应阅读准备度与间隔复习。",
   "lang": "zh-CN",
   "start_url": "./index.html",
   "scope": "./",

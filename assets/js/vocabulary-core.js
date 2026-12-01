@@ -26,3 +26,30 @@ export function searchVocabulary(cards,query="",lang="all"){
   const q=normalizeTerm(query);
   return cards.filter(card=>(lang==="all"||card.lang===lang)&&(!q||[card.surface,card.lemma,card.meaning,card.note].some(value=>normalizeTerm(value).includes(q)))).sort((a,b)=>Date.parse(a.dueAt)-Date.parse(b.dueAt));
 }
+
+function cardMasteryStatus(card){
+  if(!card)return "new";
+  return Number(card.intervalDays)>=3||Number(card.repetitions)>=2?"recalled":"saved";
+}
+export function getLessonVocabularyProfile(words={},cards=[],lang="fr"){
+  if(!["fr","de"].includes(lang))throw new TypeError("lang must be fr or de");
+  const languageCards=cards.filter(card=>card.lang===lang);
+  const items=Object.entries(words).map(([form,entry])=>{
+    const lemma=String(entry.lemma||form);
+    const formKey=normalizeTerm(form),lemmaKey=normalizeTerm(lemma);
+    const card=languageCards.find(item=>normalizeTerm(item.lemma)===lemmaKey||normalizeTerm(item.surface)===formKey||normalizeTerm(item.surface)===lemmaKey)||null;
+    return {form,lemma,meaning:String(entry.meaning||""),pos:String(entry.pos||""),status:cardMasteryStatus(card),cardId:card?.id||null};
+  });
+  const total=items.length,newCount=items.filter(item=>item.status==="new").length,savedCount=items.filter(item=>item.status==="saved").length,recalledCount=items.filter(item=>item.status==="recalled").length;
+  const collected=total-newCount;
+  return {lang,total,newCount,savedCount,recalledCount,collected,coveragePct:total?Math.round(collected/total*100):100,items};
+}
+export function getVocabularyTokenStatus(word,words={},cards=[],lang="fr"){
+  if(!["fr","de"].includes(lang))throw new TypeError("lang must be fr or de");
+  const key=normalizeTerm(word);
+  const entry=Object.entries(words).find(([form,value])=>normalizeTerm(form)===key||normalizeTerm(value.lemma||"")===key)?.[1];
+  const lemma=entry?.lemma||word;
+  const card=cards.find(item=>item.lang===lang&&(normalizeTerm(item.lemma)===normalizeTerm(lemma)||normalizeTerm(item.surface)===key));
+  if(card)return cardMasteryStatus(card);
+  return entry?"new":"neutral";
+}

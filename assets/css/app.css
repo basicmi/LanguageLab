@@ -85,3 +85,27 @@
 .grade-grid small{margin-top:4px;color:#8b918a;font-size:9px}
 .review-hint{text-align:center;color:#92958d;font-size:10px;margin:20px 0}
 @media(max-width:720px){.vocab-row{grid-template-columns:minmax(0,1fr) auto;gap:9px}.vocab-row-meta{grid-column:1;text-align:left;display:flex;gap:10px;padding-left:42px}.vocab-row-actions{grid-column:2;grid-row:1/3}.manual-word-form{grid-template-columns:1fr}.manual-word-form label:nth-child(4){grid-column:auto}.vocab-toolbar{align-items:stretch;flex-direction:column}.vocab-filters{align-self:flex-start}.review-card{padding:30px 18px}.grade-grid{grid-template-columns:repeat(2,1fr)}.review-progress{align-items:flex-start;flex-direction:column}.backup-actions{flex-wrap:wrap}}
+
+/* V1.4 · adaptive reading readiness */
+.lesson-vocab-panel{margin:12px 0 15px;padding:13px 14px 12px;background:#f0f2ed;border:1px solid #dfe5dc;border-radius:11px}
+.lesson-vocab-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.lesson-vocab-heading>div{display:grid;gap:4px}
+.lesson-vocab-heading>div>span{font-size:8px;letter-spacing:.13em;color:#8a785f}
+.lesson-vocab-heading strong{font-size:12px;color:#3c5354;font-weight:600}
+.lesson-vocab-percent{font:500 18px Georgia,"Noto Serif",serif;color:#526b5d}
+.lesson-vocab-track{height:5px;margin:10px 0 8px;background:#dfe4dc;border-radius:99px;overflow:hidden}
+.lesson-vocab-track span{display:block;height:100%;background:#829989;border-radius:99px;transition:width .25s ease}
+.lesson-vocab-legend{display:flex;flex-wrap:wrap;gap:12px;color:#78817a;font-size:9px}
+.lesson-vocab-legend span{display:flex;align-items:center;gap:5px}
+.lesson-vocab-legend i{width:6px;height:6px;border-radius:50%;display:inline-block}
+.new-dot{background:#b28b67}.saved-dot{background:#8b9b8d}.recalled-dot{background:#526b5d}
+.lesson-vocab-words{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.lesson-vocab-word{padding:4px 7px;border-radius:6px;font:11px Georgia,"Noto Serif",serif;border:1px solid #e3dfd5;background:#faf9f5;color:#8b765f}
+.lesson-vocab-word.saved{background:#e8eee8;border-color:#dce5dc;color:#637a6b}
+.lesson-vocab-word.recalled{background:#dfe9e0;border-color:#ceddce;color:#486650}
+.lesson-vocab-add{margin-top:10px!important;padding:6px 11px!important;font-size:10px!important}
+.lesson-vocab-complete{display:inline-block;margin-top:10px;color:#63816e;font-size:9px}
+.word-token.vocab-new{border-bottom:1px dashed #b28b67;background:rgba(178,139,103,.08)}
+.word-token.vocab-saved{border-bottom:1px solid #8b9b8d;background:rgba(139,155,141,.09)}
+.word-token.vocab-recalled{border-bottom:1px solid #63816e;background:rgba(99,129,110,.12);color:#3e6250}
+@media(max-width:650px){.lesson-vocab-panel{padding:11px}.lesson-vocab-legend{gap:9px}.lesson-vocab-heading strong{font-size:11px}}
