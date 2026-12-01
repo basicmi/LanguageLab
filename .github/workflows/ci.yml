@@ -16,6 +16,7 @@ jobs:
         with:
           node-version: 20
       - run: node tests/validate-curriculum.mjs
+      - run: node tests/validate-reading-engine.mjs
       - name: Check required app files
         run: |
           test -s index.html
