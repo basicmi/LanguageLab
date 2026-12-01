@@ -117,21 +117,21 @@
           {
             "pattern": "主语 + 自反动词 + 名称补语；并列第二分句",
             "chunks": [
-              [
-                "Je",
-                "主语",
-                "我"
-              ],
-              [
-                "m'appelle Claire",
-                "谓语 + 名称补语",
-                "叫作 Claire"
-              ],
-              [
-                "et j'habite à Lyon",
-                "并列分句",
-                "并且住在里昂"
-              ]
+              {
+                "text": "Je",
+                "role": "主语",
+                "meaning": "我"
+              },
+              {
+                "text": "m'appelle Claire",
+                "role": "谓语 + 名称补语",
+                "meaning": "叫作 Claire"
+              },
+              {
+                "text": "et j'habite à Lyon",
+                "role": "并列分句",
+                "meaning": "并且住在里昂"
+              }
             ],
             "grammar": [
               {
@@ -236,21 +236,21 @@
           {
             "pattern": "主语 + 变位动词 + 名称补语；并列省略主语",
             "chunks": [
-              [
-                "Ich",
-                "主语",
-                "我"
-              ],
-              [
-                "heiße Anna",
-                "谓语 + 名称补语",
-                "叫 Anna"
-              ],
-              [
-                "und wohne in Berlin",
-                "并列谓语 + 地点状语",
-                "并且住在柏林"
-              ]
+              {
+                "text": "Ich",
+                "role": "主语",
+                "meaning": "我"
+              },
+              {
+                "text": "heiße Anna",
+                "role": "谓语 + 名称补语",
+                "meaning": "叫 Anna"
+              },
+              {
+                "text": "und wohne in Berlin",
+                "role": "并列谓语 + 地点状语",
+                "meaning": "并且住在柏林"
+              }
             ],
             "grammar": [
               {
@@ -373,21 +373,21 @@
           {
             "pattern": "时间状语 + 主语 + 动词 + 宾语 + 不定式短语",
             "chunks": [
-              [
-                "Le matin",
-                "时间状语",
-                "早晨"
-              ],
-              [
-                "je lis quelques pages",
-                "主语 + 谓语 + 宾语",
-                "我读几页书"
-              ],
-              [
-                "avant de travailler",
-                "时间补充",
-                "在工作之前"
-              ]
+              {
+                "text": "Le matin",
+                "role": "时间状语",
+                "meaning": "早晨"
+              },
+              {
+                "text": "je lis quelques pages",
+                "role": "主语 + 谓语 + 宾语",
+                "meaning": "我读几页书"
+              },
+              {
+                "text": "avant de travailler",
+                "role": "时间补充",
+                "meaning": "在工作之前"
+              }
             ],
             "grammar": [
               {
@@ -492,21 +492,21 @@
           {
             "pattern": "时间状语 + 变位动词 + 主语 + 宾语 + 从句",
             "chunks": [
-              [
-                "Am Morgen",
-                "时间状语",
-                "早晨"
-              ],
-              [
-                "lese ich ein paar Seiten",
-                "谓语 + 主语 + 宾语",
-                "我读几页书"
-              ],
-              [
-                "bevor ich arbeite",
-                "从属从句",
-                "在我工作之前"
-              ]
+              {
+                "text": "Am Morgen",
+                "role": "时间状语",
+                "meaning": "早晨"
+              },
+              {
+                "text": "lese ich ein paar Seiten",
+                "role": "谓语 + 主语 + 宾语",
+                "meaning": "我读几页书"
+              },
+              {
+                "text": "bevor ich arbeite",
+                "role": "从属从句",
+                "meaning": "在我工作之前"
+              }
             ],
             "grammar": [
               {
@@ -629,21 +629,21 @@
           {
             "pattern": "地点状语 + 主语 + 动词 + 并列宾语",
             "chunks": [
-              [
-                "Dans une ville",
-                "地点状语",
-                "在一座城市里"
-              ],
-              [
-                "les places relient",
-                "主语 + 谓语",
-                "广场连接"
-              ],
-              [
-                "les rues et les quartiers",
-                "并列宾语",
-                "街道和街区"
-              ]
+              {
+                "text": "Dans une ville",
+                "role": "地点状语",
+                "meaning": "在一座城市里"
+              },
+              {
+                "text": "les places relient",
+                "role": "主语 + 谓语",
+                "meaning": "广场连接"
+              },
+              {
+                "text": "les rues et les quartiers",
+                "role": "并列宾语",
+                "meaning": "街道和街区"
+              }
             ],
             "grammar": [
               {
@@ -747,21 +747,21 @@
           {
             "pattern": "地点状语 + 变位动词 + 主语 + 并列宾语",
             "chunks": [
-              [
-                "In einer Stadt",
-                "地点状语",
-                "在一座城市里"
-              ],
-              [
-                "verbinden Plätze",
-                "谓语 + 主语",
-                "广场连接"
-              ],
-              [
-                "Straßen und Viertel",
-                "并列宾语",
-                "街道和街区"
-              ]
+              {
+                "text": "In einer Stadt",
+                "role": "地点状语",
+                "meaning": "在一座城市里"
+              },
+              {
+                "text": "verbinden Plätze",
+                "role": "谓语 + 主语",
+                "meaning": "广场连接"
+              },
+              {
+                "text": "Straßen und Viertel",
+                "role": "并列宾语",
+                "meaning": "街道和街区"
+              }
             ],
             "grammar": [
               {
@@ -884,21 +884,21 @@
           {
             "pattern": "地点状语 + 主语 + 动词 + 并列宾语",
             "chunks": [
-              [
-                "Au café",
-                "地点状语",
-                "在咖啡馆"
-              ],
-              [
-                "je commande",
-                "主语 + 谓语",
-                "我点"
-              ],
-              [
-                "un thé et un morceau de pain",
-                "并列直接宾语",
-                "一杯茶和一块面包"
-              ]
+              {
+                "text": "Au café",
+                "role": "地点状语",
+                "meaning": "在咖啡馆"
+              },
+              {
+                "text": "je commande",
+                "role": "主语 + 谓语",
+                "meaning": "我点"
+              },
+              {
+                "text": "un thé et un morceau de pain",
+                "role": "并列直接宾语",
+                "meaning": "一杯茶和一块面包"
+              }
             ],
             "grammar": [
               {
@@ -1002,21 +1002,21 @@
           {
             "pattern": "地点状语 + 变位动词 + 主语 + 宾语",
             "chunks": [
-              [
-                "Im Café",
-                "地点状语",
-                "在咖啡馆"
-              ],
-              [
-                "bestelle ich",
-                "谓语 + 主语",
-                "我点"
-              ],
-              [
-                "einen Tee und ein Stück Brot",
-                "并列第四格宾语",
-                "一杯茶和一块面包"
-              ]
+              {
+                "text": "Im Café",
+                "role": "地点状语",
+                "meaning": "在咖啡馆"
+              },
+              {
+                "text": "bestelle ich",
+                "role": "谓语 + 主语",
+                "meaning": "我点"
+              },
+              {
+                "text": "einen Tee und ein Stück Brot",
+                "role": "并列第四格宾语",
+                "meaning": "一杯茶和一块面包"
+              }
             ],
             "grammar": [
               {
@@ -1139,21 +1139,21 @@
           {
             "pattern": "物主限定词 + 主语 + 动词 + 自反不定式 + 地点/时间",
             "chunks": [
-              [
-                "Ma famille",
-                "主语",
-                "我的家人"
-              ],
-              [
-                "aime se retrouver",
-                "谓语 + 自反不定式",
-                "喜欢相聚"
-              ],
-              [
-                "à la maison le dimanche",
-                "地点和时间状语",
-                "星期天在家里"
-              ]
+              {
+                "text": "Ma famille",
+                "role": "主语",
+                "meaning": "我的家人"
+              },
+              {
+                "text": "aime se retrouver",
+                "role": "谓语 + 自反不定式",
+                "meaning": "喜欢相聚"
+              },
+              {
+                "text": "à la maison le dimanche",
+                "role": "地点和时间状语",
+                "meaning": "星期天在家里"
+              }
             ],
             "grammar": [
               {
@@ -1257,21 +1257,21 @@
           {
             "pattern": "主语 + 反身动词 + 时间副词 + 方式副词 + 地点状语",
             "chunks": [
-              [
-                "Meine Familie",
-                "主语",
-                "我的家人"
-              ],
-              [
-                "trifft sich",
-                "谓语 + 反身代词",
-                "相聚"
-              ],
-              [
-                "sonntags gern zu Hause",
-                "时间/方式/地点状语",
-                "每逢星期日喜欢在家"
-              ]
+              {
+                "text": "Meine Familie",
+                "role": "主语",
+                "meaning": "我的家人"
+              },
+              {
+                "text": "trifft sich",
+                "role": "谓语 + 反身代词",
+                "meaning": "相聚"
+              },
+              {
+                "text": "sonntags gern zu Hause",
+                "role": "时间/方式/地点状语",
+                "meaning": "每逢星期日喜欢在家"
+              }
             ],
             "grammar": [
               {
@@ -1394,21 +1394,21 @@
           {
             "pattern": "主语 + 动词 + 宾语 + 转折连词 + 主语 + 否定动词 + 宾语",
             "chunks": [
-              [
-                "Le calendrier",
-                "主语",
-                "日历"
-              ],
-              [
-                "organise le temps",
-                "谓语 + 宾语",
-                "安排时间"
-              ],
-              [
-                "mais il ne contient pas nos souvenirs",
-                "转折分句 + 否定结构",
-                "但不包含我们的记忆"
-              ]
+              {
+                "text": "Le calendrier",
+                "role": "主语",
+                "meaning": "日历"
+              },
+              {
+                "text": "organise le temps",
+                "role": "谓语 + 宾语",
+                "meaning": "安排时间"
+              },
+              {
+                "text": "mais il ne contient pas nos souvenirs",
+                "role": "转折分句 + 否定结构",
+                "meaning": "但不包含我们的记忆"
+              }
             ],
             "grammar": [
               {
@@ -1513,21 +1513,21 @@
           {
             "pattern": "主语 + 动词 + 宾语 + 转折连词 + 主语 + 动词 + 宾语",
             "chunks": [
-              [
-                "Der Kalender",
-                "主语",
-                "日历"
-              ],
-              [
-                "ordnet die Zeit",
-                "谓语 + 第四格宾语",
-                "安排时间"
-              ],
-              [
-                "aber er enthält nicht unsere Erinnerungen",
-                "转折分句 + 否定",
-                "但不包含我们的记忆"
-              ]
+              {
+                "text": "Der Kalender",
+                "role": "主语",
+                "meaning": "日历"
+              },
+              {
+                "text": "ordnet die Zeit",
+                "role": "谓语 + 第四格宾语",
+                "meaning": "安排时间"
+              },
+              {
+                "text": "aber er enthält nicht unsere Erinnerungen",
+                "role": "转折分句 + 否定",
+                "meaning": "但不包含我们的记忆"
+              }
             ],
             "grammar": [
               {
@@ -1650,21 +1650,21 @@
           {
             "pattern": "主语 + 动词 + pour + 不定式目的结构",
             "chunks": [
-              [
-                "Nous",
-                "主语",
-                "我们"
-              ],
-              [
-                "voyageons",
-                "谓语",
-                "旅行"
-              ],
-              [
-                "pour découvrir d'autres façons de vivre",
-                "目的状语",
-                "为了发现其他生活方式"
-              ]
+              {
+                "text": "Nous",
+                "role": "主语",
+                "meaning": "我们"
+              },
+              {
+                "text": "voyageons",
+                "role": "谓语",
+                "meaning": "旅行"
+              },
+              {
+                "text": "pour découvrir d'autres façons de vivre",
+                "role": "目的状语",
+                "meaning": "为了发现其他生活方式"
+              }
             ],
             "grammar": [
               {
@@ -1769,21 +1769,21 @@
           {
             "pattern": "主语 + 谓语 + um ... zu 目的结构",
             "chunks": [
-              [
-                "Wir",
-                "主语",
-                "我们"
-              ],
-              [
-                "reisen",
-                "谓语",
-                "旅行"
-              ],
-              [
-                "um andere Lebensweisen kennenzulernen",
-                "目的状语",
-                "为了认识其他生活方式"
-              ]
+              {
+                "text": "Wir",
+                "role": "主语",
+                "meaning": "我们"
+              },
+              {
+                "text": "reisen",
+                "role": "谓语",
+                "meaning": "旅行"
+              },
+              {
+                "text": "um andere Lebensweisen kennenzulernen",
+                "role": "目的状语",
+                "meaning": "为了认识其他生活方式"
+              }
             ],
             "grammar": [
               {
@@ -1906,21 +1906,21 @@
           {
             "pattern": "主语 + 间接宾语代词 + 动词 + de + 不定式 + 地点补语",
             "chunks": [
-              [
-                "Un roman",
-                "主语",
-                "一部小说"
-              ],
-              [
-                "nous permet",
-                "谓语 + 间接宾语代词",
-                "使我们能够"
-              ],
-              [
-                "d'entrer dans la vie d'un autre",
-                "de + 不定式",
-                "进入另一个人的生活"
-              ]
+              {
+                "text": "Un roman",
+                "role": "主语",
+                "meaning": "一部小说"
+              },
+              {
+                "text": "nous permet",
+                "role": "谓语 + 间接宾语代词",
+                "meaning": "使我们能够"
+              },
+              {
+                "text": "d'entrer dans la vie d'un autre",
+                "role": "de + 不定式",
+                "meaning": "进入另一个人的生活"
+              }
             ],
             "grammar": [
               {
@@ -2025,21 +2025,21 @@
           {
             "pattern": "主语 + lassen 使役结构 + 第四格 + 不定式",
             "chunks": [
-              [
-                "Ein Roman",
-                "主语",
-                "一部小说"
-              ],
-              [
-                "lässt uns",
-                "使役动词 + 宾语",
-                "让我们"
-              ],
-              [
-                "am Leben eines anderen Menschen teilhaben",
-                "固定动词结构",
-                "参与另一个人的生活"
-              ]
+              {
+                "text": "Ein Roman",
+                "role": "主语",
+                "meaning": "一部小说"
+              },
+              {
+                "text": "lässt uns",
+                "role": "使役动词 + 宾语",
+                "meaning": "让我们"
+              },
+              {
+                "text": "am Leben eines anderen Menschen teilhaben",
+                "role": "固定动词结构",
+                "meaning": "参与另一个人的生活"
+              }
             ],
             "grammar": [
               {
@@ -2162,21 +2162,21 @@
           {
             "pattern": "主语 + 动词 + 副词 + 直接宾语",
             "chunks": [
-              [
-                "La liberté",
-                "主语",
-                "自由"
-              ],
-              [
-                "suppose",
-                "谓语",
-                "意味着"
-              ],
-              [
-                "aussi la responsabilité",
-                "副词 + 直接宾语",
-                "也意味着责任"
-              ]
+              {
+                "text": "La liberté",
+                "role": "主语",
+                "meaning": "自由"
+              },
+              {
+                "text": "suppose",
+                "role": "谓语",
+                "meaning": "意味着"
+              },
+              {
+                "text": "aussi la responsabilité",
+                "role": "副词 + 直接宾语",
+                "meaning": "也意味着责任"
+              }
             ],
             "grammar": [
               {
@@ -2280,21 +2280,21 @@
           {
             "pattern": "主语 + 动词 + 副词 + 第四格宾语",
             "chunks": [
-              [
-                "Freiheit",
-                "主语",
-                "自由"
-              ],
-              [
-                "bedeutet",
-                "谓语",
-                "意味着"
-              ],
-              [
-                "auch Verantwortung",
-                "副词 + 第四格宾语",
-                "也意味着责任"
-              ]
+              {
+                "text": "Freiheit",
+                "role": "主语",
+                "meaning": "自由"
+              },
+              {
+                "text": "bedeutet",
+                "role": "谓语",
+                "meaning": "意味着"
+              },
+              {
+                "text": "auch Verantwortung",
+                "role": "副词 + 第四格宾语",
+                "meaning": "也意味着责任"
+              }
             ],
             "grammar": [
               {
@@ -2417,21 +2417,21 @@
           {
             "pattern": "主语 + 动词 + 直接宾语 + pour + 不定式目的结构",
             "chunks": [
-              [
-                "L'histoire",
-                "主语",
-                "历史"
-              ],
-              [
-                "étudie le passé",
-                "谓语 + 直接宾语",
-                "研究过去"
-              ],
-              [
-                "pour mieux comprendre le présent",
-                "目的状语",
-                "以便更好理解现在"
-              ]
+              {
+                "text": "L'histoire",
+                "role": "主语",
+                "meaning": "历史"
+              },
+              {
+                "text": "étudie le passé",
+                "role": "谓语 + 直接宾语",
+                "meaning": "研究过去"
+              },
+              {
+                "text": "pour mieux comprendre le présent",
+                "role": "目的状语",
+                "meaning": "以便更好理解现在"
+              }
             ],
             "grammar": [
               {
@@ -2534,21 +2534,21 @@
           {
             "pattern": "主语 + 动词 + 第四格宾语 + um ... zu 目的结构",
             "chunks": [
-              [
-                "Die Geschichte",
-                "主语",
-                "历史"
-              ],
-              [
-                "untersucht die Vergangenheit",
-                "谓语 + 第四格宾语",
-                "研究过去"
-              ],
-              [
-                "um die Gegenwart besser zu verstehen",
-                "目的状语",
-                "以便更好理解现在"
-              ]
+              {
+                "text": "Die Geschichte",
+                "role": "主语",
+                "meaning": "历史"
+              },
+              {
+                "text": "untersucht die Vergangenheit",
+                "role": "谓语 + 第四格宾语",
+                "meaning": "研究过去"
+              },
+              {
+                "text": "um die Gegenwart besser zu verstehen",
+                "role": "目的状语",
+                "meaning": "以便更好理解现在"
+              }
             ],
             "grammar": [
               {
@@ -2671,21 +2671,21 @@
           {
             "pattern": "主语 + 间接宾语代词 + 动词 + à + 不定式 + 方式副词",
             "chunks": [
-              [
-                "Une œuvre d'art",
-                "主语",
-                "一件艺术作品"
-              ],
-              [
-                "nous apprend",
-                "谓语 + 间接宾语代词",
-                "教会我们"
-              ],
-              [
-                "à regarder autrement",
-                "à + 不定式",
-                "以不同方式观看"
-              ]
+              {
+                "text": "Une œuvre d'art",
+                "role": "主语",
+                "meaning": "一件艺术作品"
+              },
+              {
+                "text": "nous apprend",
+                "role": "谓语 + 间接宾语代词",
+                "meaning": "教会我们"
+              },
+              {
+                "text": "à regarder autrement",
+                "role": "à + 不定式",
+                "meaning": "以不同方式观看"
+              }
             ],
             "grammar": [
               {
@@ -2789,21 +2789,21 @@
           {
             "pattern": "主语 + 动词 + 第四格宾语 + zu 不定式",
             "chunks": [
-              [
-                "Ein Kunstwerk",
-                "主语",
-                "一件艺术作品"
-              ],
-              [
-                "lehrt uns",
-                "谓语 + 第四格人称宾语",
-                "教会我们"
-              ],
-              [
-                "anders zu sehen",
-                "zu 不定式",
-                "以不同方式观看"
-              ]
+              {
+                "text": "Ein Kunstwerk",
+                "role": "主语",
+                "meaning": "一件艺术作品"
+              },
+              {
+                "text": "lehrt uns",
+                "role": "谓语 + 第四格人称宾语",
+                "meaning": "教会我们"
+              },
+              {
+                "text": "anders zu sehen",
+                "role": "zu 不定式",
+                "meaning": "以不同方式观看"
+              }
             ],
             "grammar": [
               {
@@ -2927,21 +2927,21 @@
           {
             "pattern": "主语 + 自反代词 + 动词 + par 介词短语",
             "chunks": [
-              [
-                "La société",
-                "主语",
-                "社会"
-              ],
-              [
-                "se construit",
-                "自反结构",
-                "建构起来"
-              ],
-              [
-                "par des règles et des relations",
-                "方式/手段状语",
-                "通过规则和关系"
-              ]
+              {
+                "text": "La société",
+                "role": "主语",
+                "meaning": "社会"
+              },
+              {
+                "text": "se construit",
+                "role": "自反结构",
+                "meaning": "建构起来"
+              },
+              {
+                "text": "par des règles et des relations",
+                "role": "方式/手段状语",
+                "meaning": "通过规则和关系"
+              }
             ],
             "grammar": [
               {
@@ -3046,21 +3046,21 @@
           {
             "pattern": "主语 + 状态动词 + durch 介词短语",
             "chunks": [
-              [
-                "Eine Gesellschaft",
-                "主语",
-                "一个社会"
-              ],
-              [
-                "entsteht",
-                "谓语",
-                "形成"
-              ],
-              [
-                "durch Regeln und Beziehungen",
-                "方式状语",
-                "通过规则和关系"
-              ]
+              {
+                "text": "Eine Gesellschaft",
+                "role": "主语",
+                "meaning": "一个社会"
+              },
+              {
+                "text": "entsteht",
+                "role": "谓语",
+                "meaning": "形成"
+              },
+              {
+                "text": "durch Regeln und Beziehungen",
+                "role": "方式状语",
+                "meaning": "通过规则和关系"
+              }
             ],
             "grammar": [
               {
@@ -3183,21 +3183,21 @@
           {
             "pattern": "不定式作主语 + être + 不定式补语",
             "chunks": [
-              [
-                "Apprendre",
-                "不定式主语",
-                "学习"
-              ],
-              [
-                "c'est changer",
-                "解释结构 + 不定式",
-                "就是改变"
-              ],
-              [
-                "sa manière de comprendre le monde",
-                "名词短语 + de 不定式",
-                "自己理解世界的方式"
-              ]
+              {
+                "text": "Apprendre",
+                "role": "不定式主语",
+                "meaning": "学习"
+              },
+              {
+                "text": "c'est changer",
+                "role": "解释结构 + 不定式",
+                "meaning": "就是改变"
+              },
+              {
+                "text": "sa manière de comprendre le monde",
+                "role": "名词短语 + de 不定式",
+                "meaning": "自己理解世界的方式"
+              }
             ],
             "grammar": [
               {
@@ -3301,21 +3301,21 @@
           {
             "pattern": "名词化不定式主语 + 动词 + 第四格宾语 + zu 不定式",
             "chunks": [
-              [
-                "Lernen",
-                "名词化不定式主语",
-                "学习"
-              ],
-              [
-                "bedeutet",
-                "谓语",
-                "意味着"
-              ],
-              [
-                "die eigene Sicht auf die Welt zu verändern",
-                "第四格宾语 + zu 不定式",
-                "改变自己看世界的视角"
-              ]
+              {
+                "text": "Lernen",
+                "role": "名词化不定式主语",
+                "meaning": "学习"
+              },
+              {
+                "text": "bedeutet",
+                "role": "谓语",
+                "meaning": "意味着"
+              },
+              {
+                "text": "die eigene Sicht auf die Welt zu verändern",
+                "role": "第四格宾语 + zu 不定式",
+                "meaning": "改变自己看世界的视角"
+              }
             ],
             "grammar": [
               {
@@ -3437,21 +3437,21 @@
           {
             "pattern": "不定式作主语 + c'est + 不定式宾语 + 比较限定词",
             "chunks": [
-              [
-                "Lire dans une autre langue",
-                "不定式短语作主语",
-                "用另一种语言阅读"
-              ],
-              [
-                "c'est découvrir",
-                "解释结构 + 不定式",
-                "就是发现"
-              ],
-              [
-                "une autre manière de penser",
-                "直接宾语 + de 不定式",
-                "另一种思考方式"
-              ]
+              {
+                "text": "Lire dans une autre langue",
+                "role": "不定式短语作主语",
+                "meaning": "用另一种语言阅读"
+              },
+              {
+                "text": "c'est découvrir",
+                "role": "解释结构 + 不定式",
+                "meaning": "就是发现"
+              },
+              {
+                "text": "une autre manière de penser",
+                "role": "直接宾语 + de 不定式",
+                "meaning": "另一种思考方式"
+              }
             ],
             "grammar": [
               {
@@ -3555,21 +3555,21 @@
           {
             "pattern": "带 zu 不定式短语作主语 + heißen + zu 不定式",
             "chunks": [
-              [
-                "In einer anderen Sprache zu lesen",
-                "zu 不定式短语作主语",
-                "用另一种语言阅读"
-              ],
-              [
-                "heißt",
-                "谓语",
-                "意味着"
-              ],
-              [
-                "eine andere Art zu denken zu entdecken",
-                "第四格宾语 + zu 不定式",
-                "发现另一种思考方式"
-              ]
+              {
+                "text": "In einer anderen Sprache zu lesen",
+                "role": "zu 不定式短语作主语",
+                "meaning": "用另一种语言阅读"
+              },
+              {
+                "text": "heißt",
+                "role": "谓语",
+                "meaning": "意味着"
+              },
+              {
+                "text": "eine andere Art zu denken zu entdecken",
+                "role": "第四格宾语 + zu 不定式",
+                "meaning": "发现另一种思考方式"
+              }
             ],
             "grammar": [
               {
