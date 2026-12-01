@@ -1,0 +1,19 @@
+{
+  "name": "LanguageLab — Language & Culture Laboratory",
+  "short_name": "LanguageLab",
+  "description": "法语与德语主题对照阅读，探索欧洲文化。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e9",
+  "theme_color": "#f4f1e9",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
