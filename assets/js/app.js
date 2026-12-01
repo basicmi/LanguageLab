@@ -11,7 +11,8 @@ const current=()=>S.lessons.find(x=>x.day===S.day)||S.lessons[0],done=()=>Object
 function persistVocabulary(){localStorage.setItem(K.vocabulary,JSON.stringify(S.vocabulary))}
 function resolveWord(w,l,x=current()){
  const key=norm(w),tail=key.includes("'")?key.split("'").pop():key;
- for(const lesson of S.lessons){
+ const ordered=x?[x,...S.lessons.filter(item=>item.day!==x.day)]:S.lessons;
+ for(const lesson of ordered){
   const dict=lesson[l]?.words||{};
   const entry=dict[key]||dict[tail]||Object.values(dict).find(v=>norm(v.lemma)===key||norm(v.lemma)===tail);
   if(entry)return {entry,day:lesson.day};
