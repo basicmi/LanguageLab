@@ -36,7 +36,7 @@ const html=await readFile(new URL("../index.html",import.meta.url),"utf8");
 const sw=await readFile(new URL("../sw.js",import.meta.url),"utf8");
 assert.match(app,/from "\.\/vocabulary-core\.js"/);
 assert.match(app,/languagelab:v1\.3:vocabulary/);
-for(const hook of ["data-save-word","data-start-review","data-grade","manual-word-form","import-backup","lessonVocabularyPanel","data-add-lesson-words","getVocabularyTokenStatus","vocab-'+status"])assert.ok(app.includes(hook),`missing app integration: ${hook}`);
+for(const hook of ["data-save-word","data-start-review","data-grade","manual-word-form","import-backup","lessonVocabularyPanel","data-add-lesson-words","getVocabularyTokenStatus"," vocab-"+status])assert.ok(app.includes(hook),`missing app integration: ${hook}`);
 assert.match(html,/data-view="vocabulary"/);
 assert.match(html,/<script type="module" src="\.\/assets\/js\/app\.js">/);
 assert.match(sw,/languagelab-v1\.4\.0/);
