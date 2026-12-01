@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "title": "LanguageLab · 14 天法德并行阅读入门",
-  "description": "每天约 30 分钟，以同主题法语与德语对照阅读为核心。",
+  "description": "每天约 30 分钟，以同主题法语与德语对照阅读为核心；新增逐句结构拆解、语法观察和词形信息。",
   "languages": [
     "fr",
     "de"
@@ -57,27 +57,110 @@
             "lemma": "s'appeler",
             "pos": "动词",
             "meaning": "叫作",
-            "note": "自反动词，m' 随 je 变化。"
+            "note": "自反动词，m' 随 je 变化。",
+            "morphology": {
+              "form": "m'appelle",
+              "lemma": "s'appeler",
+              "features": [
+                "直陈式现在时",
+                "第一人称单数",
+                "自反动词形式"
+              ],
+              "summary": "动词"
+            }
           },
           "habite": {
             "lemma": "habiter",
             "pos": "动词",
             "meaning": "居住",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "habite",
+              "lemma": "habiter",
+              "features": [
+                "直陈式现在时",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "étudiante": {
             "lemma": "étudiante",
             "pos": "名词",
             "meaning": "女学生",
-            "note": "阴性身份名词。"
+            "note": "阴性身份名词。",
+            "morphology": {
+              "form": "étudiante",
+              "lemma": "étudiante",
+              "features": [
+                "阴性单数名词"
+              ],
+              "summary": "名词"
+            }
           },
           "lire": {
             "lemma": "lire",
             "pos": "动词",
             "meaning": "阅读",
-            "note": "不定式。"
+            "note": "不定式。",
+            "morphology": {
+              "form": "lire",
+              "lemma": "lire",
+              "features": [
+                "不定式"
+              ],
+              "summary": "动词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 自反动词 + 名称补语；并列第二分句",
+            "chunks": [
+              [
+                "Je",
+                "主语",
+                "我"
+              ],
+              [
+                "m'appelle Claire",
+                "谓语 + 名称补语",
+                "叫作 Claire"
+              ],
+              [
+                "et j'habite à Lyon",
+                "并列分句",
+                "并且住在里昂"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "s'appeler 是自反动词：je 与 me 组合时写作 m'。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "并列连词 et 连接两个由同一主语 je 支配的谓语。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 自我介绍 · 主语代词 · 现在时",
+            "chunks": [
+              {
+                "text": "Je suis étudiante et j'aime lire.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "自我介绍 · 主语代词 · 现在时。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -94,27 +177,109 @@
             "lemma": "heißen",
             "pos": "动词",
             "meaning": "名叫",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "heiße",
+              "lemma": "heißen",
+              "features": [
+                "Präsens",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "wohne": {
             "lemma": "wohnen",
             "pos": "动词",
             "meaning": "居住",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "wohne",
+              "lemma": "wohnen",
+              "features": [
+                "Präsens",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "studentin": {
             "lemma": "Studentin",
             "pos": "名词",
             "meaning": "女学生",
-            "note": "以 -in 结尾。"
+            "note": "以 -in 结尾。",
+            "morphology": {
+              "form": "studentin",
+              "lemma": "Studentin",
+              "features": [
+                "阴性单数名词"
+              ],
+              "summary": "名词"
+            }
           },
           "gern": {
             "lemma": "gern",
             "pos": "副词",
             "meaning": "喜欢",
-            "note": "表达偏好。"
+            "note": "表达偏好。",
+            "morphology": {
+              "form": "gern",
+              "lemma": "gern",
+              "features": [
+                "副词"
+              ],
+              "summary": "副词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 变位动词 + 名称补语；并列省略主语",
+            "chunks": [
+              [
+                "Ich",
+                "主语",
+                "我"
+              ],
+              [
+                "heiße Anna",
+                "谓语 + 名称补语",
+                "叫 Anna"
+              ],
+              [
+                "und wohne in Berlin",
+                "并列谓语 + 地点状语",
+                "并且住在柏林"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "德语主句采用动词第二位（V2）：主语 Ich 后是变位动词 heiße。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "第二个并列谓语共享主语 Ich，因此可以省略重复主语。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 自我介绍 · 主语代词 · 现在时",
+            "chunks": [
+              {
+                "text": "Ich bin Studentin und lese gern.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "自我介绍 · 主语代词 · 现在时。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "法语“我住在里昂”是？",
@@ -150,27 +315,108 @@
             "lemma": "matin",
             "pos": "名词",
             "meaning": "早晨",
-            "note": "le matin 表示每天早晨。"
+            "note": "le matin 表示每天早晨。",
+            "morphology": {
+              "form": "matin",
+              "lemma": "matin",
+              "features": [
+                "le matin 表示每天早晨。"
+              ],
+              "summary": "名词"
+            }
           },
           "lis": {
             "lemma": "lire",
             "pos": "动词",
             "meaning": "阅读",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "lis",
+              "lemma": "lire",
+              "features": [
+                "直陈式现在时",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "avant": {
             "lemma": "avant",
             "pos": "介词",
             "meaning": "在……之前",
-            "note": "avant de + 不定式。"
+            "note": "avant de + 不定式。",
+            "morphology": {
+              "form": "avant",
+              "lemma": "avant",
+              "features": [
+                "avant de + 不定式。"
+              ],
+              "summary": "介词"
+            }
           },
           "lecture": {
             "lemma": "lecture",
             "pos": "名词",
             "meaning": "阅读",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "lecture",
+              "lemma": "lecture",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "时间状语 + 主语 + 动词 + 宾语 + 不定式短语",
+            "chunks": [
+              [
+                "Le matin",
+                "时间状语",
+                "早晨"
+              ],
+              [
+                "je lis quelques pages",
+                "主语 + 谓语 + 宾语",
+                "我读几页书"
+              ],
+              [
+                "avant de travailler",
+                "时间补充",
+                "在工作之前"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "句首时间状语后用逗号，主语仍放在变位动词 lis 前。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "avant de + 不定式表示“在做……之前”。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 时间表达 · 现在时 · 从句动词位置",
+            "chunks": [
+              {
+                "text": "Le soir, je garde un moment pour la musique.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "时间表达 · 现在时 · 从句动词位置。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -187,27 +433,109 @@
             "lemma": "Morgen",
             "pos": "名词",
             "meaning": "早晨",
-            "note": "Am Morgen 是时间状语。"
+            "note": "Am Morgen 是时间状语。",
+            "morphology": {
+              "form": "morgen",
+              "lemma": "Morgen",
+              "features": [
+                "Am Morgen 是时间状语。"
+              ],
+              "summary": "名词"
+            }
           },
           "lese": {
             "lemma": "lesen",
             "pos": "动词",
             "meaning": "阅读",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "lese",
+              "lemma": "lesen",
+              "features": [
+                "Präsens",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "bevor": {
             "lemma": "bevor",
             "pos": "连词",
             "meaning": "在……之前",
-            "note": "从句变位动词放句末。"
+            "note": "从句变位动词放句末。",
+            "morphology": {
+              "form": "bevor",
+              "lemma": "bevor",
+              "features": [
+                "从属连词",
+                "从句动词后置"
+              ],
+              "summary": "连词"
+            }
           },
           "zeit": {
             "lemma": "Zeit",
             "pos": "名词",
             "meaning": "时间",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "zeit",
+              "lemma": "Zeit",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "时间状语 + 变位动词 + 主语 + 宾语 + 从句",
+            "chunks": [
+              [
+                "Am Morgen",
+                "时间状语",
+                "早晨"
+              ],
+              [
+                "lese ich ein paar Seiten",
+                "谓语 + 主语 + 宾语",
+                "我读几页书"
+              ],
+              [
+                "bevor ich arbeite",
+                "从属从句",
+                "在我工作之前"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "时间状语位于句首时，变位动词仍占主句第二位，主语移到动词之后。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "bevor 引导从句，变位动词 arbeite 放在从句末尾。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 时间表达 · 现在时 · 从句动词位置",
+            "chunks": [
+              {
+                "text": "Am Abend nehme ich mir Zeit für Musik.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "时间表达 · 现在时 · 从句动词位置。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 bevor 引导从句时，变位动词通常放在哪里？",
@@ -243,27 +571,108 @@
             "lemma": "ville",
             "pos": "名词",
             "meaning": "城市",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "ville",
+              "lemma": "ville",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "places": {
             "lemma": "place",
             "pos": "名词",
             "meaning": "广场",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "places",
+              "lemma": "place",
+              "features": [
+                "阴性复数"
+              ],
+              "summary": "名词"
+            }
           },
           "relient": {
             "lemma": "relier",
             "pos": "动词",
             "meaning": "连接",
-            "note": "第三人称复数现在时。"
+            "note": "第三人称复数现在时。",
+            "morphology": {
+              "form": "relient",
+              "lemma": "relier",
+              "features": [
+                "直陈式现在时",
+                "第三人称复数"
+              ],
+              "summary": "动词"
+            }
           },
           "quartiers": {
             "lemma": "quartier",
             "pos": "名词",
             "meaning": "街区",
-            "note": "阳性复数。"
+            "note": "阳性复数。",
+            "morphology": {
+              "form": "quartiers",
+              "lemma": "quartier",
+              "features": [
+                "阳性复数。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "地点状语 + 主语 + 动词 + 并列宾语",
+            "chunks": [
+              [
+                "Dans une ville",
+                "地点状语",
+                "在一座城市里"
+              ],
+              [
+                "les places relient",
+                "主语 + 谓语",
+                "广场连接"
+              ],
+              [
+                "les rues et les quartiers",
+                "并列宾语",
+                "街道和街区"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "dans + 地点表示“在……里面”。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "relier 的主语 les places 为复数，因此动词变位为 relient。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 地点名词 · 介词 · 复数",
+            "chunks": [
+              {
+                "text": "On y rencontre des habitants et des visiteurs.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "地点名词 · 介词 · 复数。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -280,27 +689,108 @@
             "lemma": "Stadt",
             "pos": "名词",
             "meaning": "城市",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "stadt",
+              "lemma": "Stadt",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "plätze": {
             "lemma": "Platz",
             "pos": "名词",
             "meaning": "广场",
-            "note": "阳性复数。"
+            "note": "阳性复数。",
+            "morphology": {
+              "form": "plätze",
+              "lemma": "Platz",
+              "features": [
+                "阳性复数。"
+              ],
+              "summary": "名词"
+            }
           },
           "verbinden": {
             "lemma": "verbinden",
             "pos": "动词",
             "meaning": "连接",
-            "note": "第三人称复数现在时。"
+            "note": "第三人称复数现在时。",
+            "morphology": {
+              "form": "verbinden",
+              "lemma": "verbinden",
+              "features": [
+                "Präsens",
+                "第三人称复数"
+              ],
+              "summary": "动词"
+            }
           },
           "man": {
             "lemma": "man",
             "pos": "代词",
             "meaning": "人们",
-            "note": "泛指主语。"
+            "note": "泛指主语。",
+            "morphology": {
+              "form": "man",
+              "lemma": "man",
+              "features": [
+                "泛指主语。"
+              ],
+              "summary": "代词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "地点状语 + 变位动词 + 主语 + 并列宾语",
+            "chunks": [
+              [
+                "In einer Stadt",
+                "地点状语",
+                "在一座城市里"
+              ],
+              [
+                "verbinden Plätze",
+                "谓语 + 主语",
+                "广场连接"
+              ],
+              [
+                "Straßen und Viertel",
+                "并列宾语",
+                "街道和街区"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "地点短语位于句首，变位动词 verbinden 仍在第二位，主语 Plätze 随后出现。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "Plätze 是复数主语，因此动词使用 verbinden。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 地点名词 · 介词 · 复数",
+            "chunks": [
+              {
+                "text": "Dort begegnet man Bewohnern und Besuchern.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "地点名词 · 介词 · 复数。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语静态地点 in einer Stadt 中，in 后通常使用哪一格？",
@@ -336,27 +826,108 @@
             "lemma": "café",
             "pos": "名词",
             "meaning": "咖啡馆",
-            "note": "au = à + le。"
+            "note": "au = à + le。",
+            "morphology": {
+              "form": "café",
+              "lemma": "café",
+              "features": [
+                "au = à + le。"
+              ],
+              "summary": "名词"
+            }
           },
           "commande": {
             "lemma": "commander",
             "pos": "动词",
             "meaning": "点餐",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "commande",
+              "lemma": "commander",
+              "features": [
+                "直陈式现在时",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "thé": {
             "lemma": "thé",
             "pos": "名词",
             "meaning": "茶",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "thé",
+              "lemma": "thé",
+              "features": [
+                "阳性单数名词"
+              ],
+              "summary": "名词"
+            }
           },
           "morceau": {
             "lemma": "morceau",
             "pos": "名词",
             "meaning": "一块",
-            "note": "un morceau de。"
+            "note": "un morceau de。",
+            "morphology": {
+              "form": "morceau",
+              "lemma": "morceau",
+              "features": [
+                "un morceau de。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "地点状语 + 主语 + 动词 + 并列宾语",
+            "chunks": [
+              [
+                "Au café",
+                "地点状语",
+                "在咖啡馆"
+              ],
+              [
+                "je commande",
+                "主语 + 谓语",
+                "我点"
+              ],
+              [
+                "un thé et un morceau de pain",
+                "并列直接宾语",
+                "一杯茶和一块面包"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "au 是 à + le 的缩合形式。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "commander 的直接宾语使用名词短语；un morceau de pain 是“一块面包”。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 点餐表达 · 冠词 · 礼貌语气",
+            "chunks": [
+              {
+                "text": "Je prends le temps de regarder la rue.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "点餐表达 · 冠词 · 礼貌语气。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -373,27 +944,108 @@
             "lemma": "in dem",
             "pos": "介词缩合",
             "meaning": "在……里面",
-            "note": "im = in + dem。"
+            "note": "im = in + dem。",
+            "morphology": {
+              "form": "im",
+              "lemma": "in dem",
+              "features": [
+                "in dem · 第三格"
+              ],
+              "summary": "介词缩合"
+            }
           },
           "bestelle": {
             "lemma": "bestellen",
             "pos": "动词",
             "meaning": "点餐",
-            "note": "第一人称单数现在时。"
+            "note": "第一人称单数现在时。",
+            "morphology": {
+              "form": "bestelle",
+              "lemma": "bestellen",
+              "features": [
+                "Präsens",
+                "第一人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "einen": {
             "lemma": "ein",
             "pos": "冠词",
             "meaning": "一个（阳性第四格）",
-            "note": "直接宾语。"
+            "note": "直接宾语。",
+            "morphology": {
+              "form": "einen",
+              "lemma": "ein",
+              "features": [
+                "阳性第四格"
+              ],
+              "summary": "冠词"
+            }
           },
           "stück": {
             "lemma": "Stück",
             "pos": "名词",
             "meaning": "块；件",
-            "note": "ein Stück Brot。"
+            "note": "ein Stück Brot。",
+            "morphology": {
+              "form": "stück",
+              "lemma": "Stück",
+              "features": [
+                "ein Stück Brot。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "地点状语 + 变位动词 + 主语 + 宾语",
+            "chunks": [
+              [
+                "Im Café",
+                "地点状语",
+                "在咖啡馆"
+              ],
+              [
+                "bestelle ich",
+                "谓语 + 主语",
+                "我点"
+              ],
+              [
+                "einen Tee und ein Stück Brot",
+                "并列第四格宾语",
+                "一杯茶和一块面包"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "im = in dem；表示静态地点时使用第三格。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "bestellen 的直接宾语用第四格，阳性 ein Tee 在第四格变为 einen Tee。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 点餐表达 · 冠词 · 礼貌语气",
+            "chunks": [
+              {
+                "text": "Ich nehme mir Zeit, die Straße zu beobachten.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "点餐表达 · 冠词 · 礼貌语气。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 einen Tee 中为什么使用 einen？",
@@ -429,27 +1081,108 @@
             "lemma": "famille",
             "pos": "名词",
             "meaning": "家庭",
-            "note": "阴性集合名词。"
+            "note": "阴性集合名词。",
+            "morphology": {
+              "form": "famille",
+              "lemma": "famille",
+              "features": [
+                "阴性集合名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "retrouver": {
             "lemma": "se retrouver",
             "pos": "动词",
             "meaning": "相聚",
-            "note": "自反形式。"
+            "note": "自反形式。",
+            "morphology": {
+              "form": "retrouver",
+              "lemma": "se retrouver",
+              "features": [
+                "自反不定式"
+              ],
+              "summary": "动词"
+            }
           },
           "dimanche": {
             "lemma": "dimanche",
             "pos": "名词",
             "meaning": "星期日",
-            "note": "le dimanche 表示每逢星期日。"
+            "note": "le dimanche 表示每逢星期日。",
+            "morphology": {
+              "form": "dimanche",
+              "lemma": "dimanche",
+              "features": [
+                "le dimanche 表示每逢星期日。"
+              ],
+              "summary": "名词"
+            }
           },
           "partageons": {
             "lemma": "partager",
             "pos": "动词",
             "meaning": "分享",
-            "note": "第一人称复数。"
+            "note": "第一人称复数。",
+            "morphology": {
+              "form": "partageons",
+              "lemma": "partager",
+              "features": [
+                "直陈式现在时",
+                "第一人称复数"
+              ],
+              "summary": "动词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "物主限定词 + 主语 + 动词 + 自反不定式 + 地点/时间",
+            "chunks": [
+              [
+                "Ma famille",
+                "主语",
+                "我的家人"
+              ],
+              [
+                "aime se retrouver",
+                "谓语 + 自反不定式",
+                "喜欢相聚"
+              ],
+              [
+                "à la maison le dimanche",
+                "地点和时间状语",
+                "星期天在家里"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "ma 与阴性单数名词 famille 保持一致。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "aimer + 不定式；se retrouver 中 se 与不定式一起保留。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 所有格 · 反身结构 · 时间表达",
+            "chunks": [
+              {
+                "text": "Nous partageons un repas et parlons de la semaine.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "所有格 · 反身结构 · 时间表达。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -466,27 +1199,108 @@
             "lemma": "Familie",
             "pos": "名词",
             "meaning": "家庭",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "familie",
+              "lemma": "Familie",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "trifft": {
             "lemma": "sich treffen",
             "pos": "动词",
             "meaning": "相聚",
-            "note": "反身结构。"
+            "note": "反身结构。",
+            "morphology": {
+              "form": "trifft",
+              "lemma": "sich treffen",
+              "features": [
+                "Präsens",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "sonntags": {
             "lemma": "sonntags",
             "pos": "副词",
             "meaning": "每逢星期日",
-            "note": "-s 构成周期副词。"
+            "note": "-s 构成周期副词。",
+            "morphology": {
+              "form": "sonntags",
+              "lemma": "sonntags",
+              "features": [
+                "时间副词"
+              ],
+              "summary": "副词"
+            }
           },
           "hause": {
             "lemma": "Haus",
             "pos": "名词",
             "meaning": "家",
-            "note": "zu Hause = 在家。"
+            "note": "zu Hause = 在家。",
+            "morphology": {
+              "form": "hause",
+              "lemma": "Haus",
+              "features": [
+                "zu Hause = 在家。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 反身动词 + 时间副词 + 方式副词 + 地点状语",
+            "chunks": [
+              [
+                "Meine Familie",
+                "主语",
+                "我的家人"
+              ],
+              [
+                "trifft sich",
+                "谓语 + 反身代词",
+                "相聚"
+              ],
+              [
+                "sonntags gern zu Hause",
+                "时间/方式/地点状语",
+                "每逢星期日喜欢在家"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "sich treffen 是反身结构，第三人称单数 trifft 与 Familie 一致。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "zu Hause 是固定表达“在家”；sonntags 表示每逢星期日。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 所有格 · 反身结构 · 时间表达",
+            "chunks": [
+              {
+                "text": "Wir teilen eine Mahlzeit und sprechen über die Woche.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "所有格 · 反身结构 · 时间表达。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 zu Hause 的意思是？",
@@ -522,27 +1336,108 @@
             "lemma": "calendrier",
             "pos": "名词",
             "meaning": "日历",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "calendrier",
+              "lemma": "calendrier",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "organise": {
             "lemma": "organiser",
             "pos": "动词",
             "meaning": "安排",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "organise",
+              "lemma": "organiser",
+              "features": [
+                "直陈式现在时",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "souvenirs": {
             "lemma": "souvenir",
             "pos": "名词",
             "meaning": "回忆",
-            "note": "阳性复数。"
+            "note": "阳性复数。",
+            "morphology": {
+              "form": "souvenirs",
+              "lemma": "souvenir",
+              "features": [
+                "阳性复数"
+              ],
+              "summary": "名词"
+            }
           },
           "sens": {
             "lemma": "sens",
             "pos": "名词",
             "meaning": "意义",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "sens",
+              "lemma": "sens",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 宾语 + 转折连词 + 主语 + 否定动词 + 宾语",
+            "chunks": [
+              [
+                "Le calendrier",
+                "主语",
+                "日历"
+              ],
+              [
+                "organise le temps",
+                "谓语 + 宾语",
+                "安排时间"
+              ],
+              [
+                "mais il ne contient pas nos souvenirs",
+                "转折分句 + 否定结构",
+                "但不包含我们的记忆"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "mais 引出转折，il 指代前面的 calendrier。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "ne ... pas 构成否定；法语书面语中 ne 通常保留。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 抽象名词 · 转折连词 · 现在时",
+            "chunks": [
+              {
+                "text": "Un souvenir peut changer de sens avec les années.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "抽象名词 · 转折连词 · 现在时。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -559,27 +1454,109 @@
             "lemma": "Kalender",
             "pos": "名词",
             "meaning": "日历",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "kalender",
+              "lemma": "Kalender",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "ordnet": {
             "lemma": "ordnen",
             "pos": "动词",
             "meaning": "安排",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "ordnet",
+              "lemma": "ordnen",
+              "features": [
+                "Präsens",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "enthält": {
             "lemma": "enthalten",
             "pos": "动词",
             "meaning": "包含",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "enthält",
+              "lemma": "enthalten",
+              "features": [
+                "Präsens",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "erinnerung": {
             "lemma": "Erinnerung",
             "pos": "名词",
             "meaning": "记忆",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "erinnerung",
+              "lemma": "Erinnerung",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 宾语 + 转折连词 + 主语 + 动词 + 宾语",
+            "chunks": [
+              [
+                "Der Kalender",
+                "主语",
+                "日历"
+              ],
+              [
+                "ordnet die Zeit",
+                "谓语 + 第四格宾语",
+                "安排时间"
+              ],
+              [
+                "aber er enthält nicht unsere Erinnerungen",
+                "转折分句 + 否定",
+                "但不包含我们的记忆"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "aber 是并列连词，连接两个主句；每个主句遵循动词第二位。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "nicht 否定谓语内容；enthalten 的直接宾语使用第四格。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 抽象名词 · 转折连词 · 现在时",
+            "chunks": [
+              {
+                "text": "Eine Erinnerung kann sich im Laufe der Jahre verändern.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "抽象名词 · 转折连词 · 现在时。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语情态动词 kann 后的实义动词通常放在哪里？",
@@ -615,27 +1592,108 @@
             "lemma": "voyager",
             "pos": "动词",
             "meaning": "旅行",
-            "note": "第一人称复数。"
+            "note": "第一人称复数。",
+            "morphology": {
+              "form": "voyageons",
+              "lemma": "voyager",
+              "features": [
+                "直陈式现在时",
+                "第一人称复数"
+              ],
+              "summary": "动词"
+            }
           },
           "pour": {
             "lemma": "pour",
             "pos": "介词",
             "meaning": "为了",
-            "note": "pour + 不定式表达目的。"
+            "note": "pour + 不定式表达目的。",
+            "morphology": {
+              "form": "pour",
+              "lemma": "pour",
+              "features": [
+                "pour + 不定式表达目的。"
+              ],
+              "summary": "介词"
+            }
           },
           "découvrir": {
             "lemma": "découvrir",
             "pos": "动词",
             "meaning": "发现",
-            "note": "不定式。"
+            "note": "不定式。",
+            "morphology": {
+              "form": "découvrir",
+              "lemma": "découvrir",
+              "features": [
+                "不定式"
+              ],
+              "summary": "动词"
+            }
           },
           "autrement": {
             "lemma": "autrement",
             "pos": "副词",
             "meaning": "以不同方式",
-            "note": "方式副词。"
+            "note": "方式副词。",
+            "morphology": {
+              "form": "autrement",
+              "lemma": "autrement",
+              "features": [
+                "方式副词。"
+              ],
+              "summary": "副词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + pour + 不定式目的结构",
+            "chunks": [
+              [
+                "Nous",
+                "主语",
+                "我们"
+              ],
+              [
+                "voyageons",
+                "谓语",
+                "旅行"
+              ],
+              [
+                "pour découvrir d'autres façons de vivre",
+                "目的状语",
+                "为了发现其他生活方式"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "voyageons 是 voyager 的第一人称复数现在时。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "pour + 不定式表达目的；d'autres 是 de + autres 的省音形式。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 目的表达 · 不定式结构 · 文化观察",
+            "chunks": [
+              {
+                "text": "Dans chaque lieu, nous apprenons à regarder autrement.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "目的表达 · 不定式结构 · 文化观察。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -652,27 +1710,109 @@
             "lemma": "reisen",
             "pos": "动词",
             "meaning": "旅行",
-            "note": "第一人称复数。"
+            "note": "第一人称复数。",
+            "morphology": {
+              "form": "reisen",
+              "lemma": "reisen",
+              "features": [
+                "Präsens",
+                "第一人称复数"
+              ],
+              "summary": "动词"
+            }
           },
           "um": {
             "lemma": "um",
             "pos": "结构词",
             "meaning": "为了",
-            "note": "um ... zu 表目的。"
+            "note": "um ... zu 表目的。",
+            "morphology": {
+              "form": "um",
+              "lemma": "um",
+              "features": [
+                "um ... zu 表目的。"
+              ],
+              "summary": "结构词"
+            }
           },
           "lebensweisen": {
             "lemma": "Lebensweise",
             "pos": "名词",
             "meaning": "生活方式",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "lebensweisen",
+              "lemma": "Lebensweise",
+              "features": [
+                "阴性复数。"
+              ],
+              "summary": "名词"
+            }
           },
           "kennenzulernen": {
             "lemma": "kennenlernen",
             "pos": "动词",
             "meaning": "了解",
-            "note": "zu 插入可分动词。"
+            "note": "zu 插入可分动词。",
+            "morphology": {
+              "form": "kennenzulernen",
+              "lemma": "kennenlernen",
+              "features": [
+                "zu 不定式",
+                "可分动词"
+              ],
+              "summary": "动词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 谓语 + um ... zu 目的结构",
+            "chunks": [
+              [
+                "Wir",
+                "主语",
+                "我们"
+              ],
+              [
+                "reisen",
+                "谓语",
+                "旅行"
+              ],
+              [
+                "um andere Lebensweisen kennenzulernen",
+                "目的状语",
+                "为了认识其他生活方式"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "um ... zu + 不定式表示目的。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "kennenlernen 是可分动词；与 zu 连用时写作 kennenzulernen。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 目的表达 · 不定式结构 · 文化观察",
+            "chunks": [
+              {
+                "text": "An jedem Ort lernen wir, anders zu sehen.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "目的表达 · 不定式结构 · 文化观察。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 um ... zu 结构通常表达什么？",
@@ -708,27 +1848,108 @@
             "lemma": "roman",
             "pos": "名词",
             "meaning": "小说",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "roman",
+              "lemma": "roman",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "permet": {
             "lemma": "permettre",
             "pos": "动词",
             "meaning": "使得",
-            "note": "permettre à quelqu'un de。"
+            "note": "permettre à quelqu'un de。",
+            "morphology": {
+              "form": "permet",
+              "lemma": "permettre",
+              "features": [
+                "直陈式现在时",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "entrer": {
             "lemma": "entrer",
             "pos": "动词",
             "meaning": "进入",
-            "note": "不定式。"
+            "note": "不定式。",
+            "morphology": {
+              "form": "entrer",
+              "lemma": "entrer",
+              "features": [
+                "不定式"
+              ],
+              "summary": "动词"
+            }
           },
           "personnages": {
             "lemma": "personnage",
             "pos": "名词",
             "meaning": "人物",
-            "note": "阳性复数。"
+            "note": "阳性复数。",
+            "morphology": {
+              "form": "personnages",
+              "lemma": "personnage",
+              "features": [
+                "阳性复数。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 间接宾语代词 + 动词 + de + 不定式 + 地点补语",
+            "chunks": [
+              [
+                "Un roman",
+                "主语",
+                "一部小说"
+              ],
+              [
+                "nous permet",
+                "谓语 + 间接宾语代词",
+                "使我们能够"
+              ],
+              [
+                "d'entrer dans la vie d'un autre",
+                "de + 不定式",
+                "进入另一个人的生活"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "permettre à quelqu'un de faire quelque chose：使某人能够做某事。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "nous 是 permettre 的间接宾语代词；entrer dans 表示进入。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 不定式结构 · 人物与叙事",
+            "chunks": [
+              {
+                "text": "Les personnages montrent des choix et des émotions.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "不定式结构 · 人物与叙事。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -745,27 +1966,109 @@
             "lemma": "Roman",
             "pos": "名词",
             "meaning": "小说",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "roman",
+              "lemma": "Roman",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "lässt": {
             "lemma": "lassen",
             "pos": "动词",
             "meaning": "让；使",
-            "note": "常接不定式。"
+            "note": "常接不定式。",
+            "morphology": {
+              "form": "lässt",
+              "lemma": "lassen",
+              "features": [
+                "Präsens",
+                "第三人称单数",
+                "lassen 使役结构"
+              ],
+              "summary": "动词"
+            }
           },
           "leben": {
             "lemma": "Leben",
             "pos": "名词",
             "meaning": "生活",
-            "note": "中性名词。"
+            "note": "中性名词。",
+            "morphology": {
+              "form": "leben",
+              "lemma": "Leben",
+              "features": [
+                "中性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "figuren": {
             "lemma": "Figur",
             "pos": "名词",
             "meaning": "人物",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "figuren",
+              "lemma": "Figur",
+              "features": [
+                "阴性复数。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + lassen 使役结构 + 第四格 + 不定式",
+            "chunks": [
+              [
+                "Ein Roman",
+                "主语",
+                "一部小说"
+              ],
+              [
+                "lässt uns",
+                "使役动词 + 宾语",
+                "让我们"
+              ],
+              [
+                "am Leben eines anderen Menschen teilhaben",
+                "固定动词结构",
+                "参与另一个人的生活"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "lassen + 宾语 + 不定式表示“让某人做某事”，不定式置于句末。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "teilhaben an + 第三格；am = an dem。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 不定式结构 · 人物与叙事",
+            "chunks": [
+              {
+                "text": "Die Figuren zeigen Entscheidungen und Gefühle.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "不定式结构 · 人物与叙事。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "法语 permettre 的常见结构是？",
@@ -801,27 +2104,108 @@
             "lemma": "liberté",
             "pos": "名词",
             "meaning": "自由",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "liberté",
+              "lemma": "liberté",
+              "features": [
+                "阴性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "suppose": {
             "lemma": "supposer",
             "pos": "动词",
             "meaning": "意味着",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "suppose",
+              "lemma": "supposer",
+              "features": [
+                "直陈式现在时",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "responsabilité": {
             "lemma": "responsabilité",
             "pos": "名词",
             "meaning": "责任",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "responsabilité",
+              "lemma": "responsabilité",
+              "features": [
+                "阴性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "conséquences": {
             "lemma": "conséquence",
             "pos": "名词",
             "meaning": "后果",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "conséquences",
+              "lemma": "conséquence",
+              "features": [
+                "阴性复数"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 副词 + 直接宾语",
+            "chunks": [
+              [
+                "La liberté",
+                "主语",
+                "自由"
+              ],
+              [
+                "suppose",
+                "谓语",
+                "意味着"
+              ],
+              [
+                "aussi la responsabilité",
+                "副词 + 直接宾语",
+                "也意味着责任"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "supposer 在这里表示“意味着/预设”，后接直接宾语。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "aussi 是副词，表示“也”。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 抽象概念 · 情态表达 · 观点讨论",
+            "chunks": [
+              {
+                "text": "Une personne libre peut choisir, mais elle doit réfléchir aux conséquences.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "抽象概念 · 情态表达 · 观点讨论。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -838,27 +2222,108 @@
             "lemma": "Freiheit",
             "pos": "名词",
             "meaning": "自由",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "freiheit",
+              "lemma": "Freiheit",
+              "features": [
+                "阴性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "bedeutet": {
             "lemma": "bedeuten",
             "pos": "动词",
             "meaning": "意味着",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "bedeutet",
+              "lemma": "bedeuten",
+              "features": [
+                "Präsens",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "verantwortung": {
             "lemma": "Verantwortung",
             "pos": "名词",
             "meaning": "责任",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "verantwortung",
+              "lemma": "Verantwortung",
+              "features": [
+                "阴性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "nachdenken": {
             "lemma": "nachdenken",
             "pos": "动词",
             "meaning": "思考",
-            "note": "nachdenken über + 第四格。"
+            "note": "nachdenken über + 第四格。",
+            "morphology": {
+              "form": "nachdenken",
+              "lemma": "nachdenken",
+              "features": [
+                "不定式"
+              ],
+              "summary": "动词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 副词 + 第四格宾语",
+            "chunks": [
+              [
+                "Freiheit",
+                "主语",
+                "自由"
+              ],
+              [
+                "bedeutet",
+                "谓语",
+                "意味着"
+              ],
+              [
+                "auch Verantwortung",
+                "副词 + 第四格宾语",
+                "也意味着责任"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "bedeuten 的直接宾语使用第四格；抽象名词 Verantwortung 在此无冠词。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "auch 放在宾语前强调“也”。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 抽象概念 · 情态表达 · 观点讨论",
+            "chunks": [
+              {
+                "text": "Ein freier Mensch kann wählen, muss aber über die Folgen nachdenken.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "抽象概念 · 情态表达 · 观点讨论。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 nachdenken über 后面通常接什么格？",
@@ -894,27 +2359,108 @@
             "lemma": "histoire",
             "pos": "名词",
             "meaning": "历史",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "histoire",
+              "lemma": "histoire",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "étudie": {
             "lemma": "étudier",
             "pos": "动词",
             "meaning": "研究",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "étudie",
+              "lemma": "étudier",
+              "features": [
+                "直陈式现在时",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "passé": {
             "lemma": "passé",
             "pos": "名词",
             "meaning": "过去",
-            "note": "le passé。"
+            "note": "le passé。",
+            "morphology": {
+              "form": "passé",
+              "lemma": "passé",
+              "features": [
+                "le passé。"
+              ],
+              "summary": "名词"
+            }
           },
           "présent": {
             "lemma": "présent",
             "pos": "名词",
             "meaning": "现在",
-            "note": "le présent。"
+            "note": "le présent。",
+            "morphology": {
+              "form": "présent",
+              "lemma": "présent",
+              "features": [
+                "le présent。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 直接宾语 + pour + 不定式目的结构",
+            "chunks": [
+              [
+                "L'histoire",
+                "主语",
+                "历史"
+              ],
+              [
+                "étudie le passé",
+                "谓语 + 直接宾语",
+                "研究过去"
+              ],
+              [
+                "pour mieux comprendre le présent",
+                "目的状语",
+                "以便更好理解现在"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "étudier 的直接宾语是 le passé。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "pour + 不定式表示目的；mieux 是 bien 的比较级副词。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 过去与现在 · 目的结构 · 抽象词汇",
+            "chunks": [
+              {
+                "text": "Chaque époque laisse des traces dans les villes.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "过去与现在 · 目的结构 · 抽象词汇。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -931,27 +2477,107 @@
             "lemma": "Geschichte",
             "pos": "名词",
             "meaning": "历史",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "geschichte",
+              "lemma": "Geschichte",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "vergangenheit": {
             "lemma": "Vergangenheit",
             "pos": "名词",
             "meaning": "过去",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "vergangenheit",
+              "lemma": "Vergangenheit",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "gegenwart": {
             "lemma": "Gegenwart",
             "pos": "名词",
             "meaning": "现在",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "gegenwart",
+              "lemma": "Gegenwart",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "epoche": {
             "lemma": "Epoche",
             "pos": "名词",
             "meaning": "时代",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "epoche",
+              "lemma": "Epoche",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 第四格宾语 + um ... zu 目的结构",
+            "chunks": [
+              [
+                "Die Geschichte",
+                "主语",
+                "历史"
+              ],
+              [
+                "untersucht die Vergangenheit",
+                "谓语 + 第四格宾语",
+                "研究过去"
+              ],
+              [
+                "um die Gegenwart besser zu verstehen",
+                "目的状语",
+                "以便更好理解现在"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "untersuchen 的直接宾语使用第四格。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "um ... zu + 不定式表示目的；zu 位于 verstehen 前。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 过去与现在 · 目的结构 · 抽象词汇",
+            "chunks": [
+              {
+                "text": "Jede Epoche hinterlässt Spuren in Städten.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "过去与现在 · 目的结构 · 抽象词汇。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "法语 pour mieux comprendre le présent 中，pour 表示什么？",
@@ -987,27 +2613,108 @@
             "lemma": "œuvre",
             "pos": "名词",
             "meaning": "作品",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "œuvre",
+              "lemma": "œuvre",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "apprend": {
             "lemma": "apprendre",
             "pos": "动词",
             "meaning": "教会",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "apprend",
+              "lemma": "apprendre",
+              "features": [
+                "直陈式现在时",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "lumière": {
             "lemma": "lumière",
             "pos": "名词",
             "meaning": "光线",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "lumière",
+              "lemma": "lumière",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "perception": {
             "lemma": "perception",
             "pos": "名词",
             "meaning": "感知",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "perception",
+              "lemma": "perception",
+              "features": [
+                "阴性单数名词"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 间接宾语代词 + 动词 + à + 不定式 + 方式副词",
+            "chunks": [
+              [
+                "Une œuvre d'art",
+                "主语",
+                "一件艺术作品"
+              ],
+              [
+                "nous apprend",
+                "谓语 + 间接宾语代词",
+                "教会我们"
+              ],
+              [
+                "à regarder autrement",
+                "à + 不定式",
+                "以不同方式观看"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "apprendre à quelqu'un à faire quelque chose：教某人做某事。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "autrement 修饰 regarder，表达观看方式的变化。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 感知动词 · 视觉词汇 · 形容词",
+            "chunks": [
+              {
+                "text": "La couleur, la lumière et la forme changent notre perception.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "感知动词 · 视觉词汇 · 形容词。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -1024,27 +2731,108 @@
             "lemma": "Kunstwerk",
             "pos": "名词",
             "meaning": "艺术作品",
-            "note": "中性名词。"
+            "note": "中性名词。",
+            "morphology": {
+              "form": "kunstwerk",
+              "lemma": "Kunstwerk",
+              "features": [
+                "中性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "lehrt": {
             "lemma": "lehren",
             "pos": "动词",
             "meaning": "教",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "lehrt",
+              "lemma": "lehren",
+              "features": [
+                "Präsens",
+                "第三人称单数"
+              ],
+              "summary": "动词"
+            }
           },
           "anders": {
             "lemma": "anders",
             "pos": "副词",
             "meaning": "不同地",
-            "note": "修饰 sehen。"
+            "note": "修饰 sehen。",
+            "morphology": {
+              "form": "anders",
+              "lemma": "anders",
+              "features": [
+                "副词"
+              ],
+              "summary": "副词"
+            }
           },
           "wahrnehmung": {
             "lemma": "Wahrnehmung",
             "pos": "名词",
             "meaning": "感知",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "wahrnehmung",
+              "lemma": "Wahrnehmung",
+              "features": [
+                "阴性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 动词 + 第四格宾语 + zu 不定式",
+            "chunks": [
+              [
+                "Ein Kunstwerk",
+                "主语",
+                "一件艺术作品"
+              ],
+              [
+                "lehrt uns",
+                "谓语 + 第四格人称宾语",
+                "教会我们"
+              ],
+              [
+                "anders zu sehen",
+                "zu 不定式",
+                "以不同方式观看"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "lehren + 第四格人称宾语 + 不定式：教某人做某事。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "zu sehen 是不定式结构；anders 修饰 sehen。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 感知动词 · 视觉词汇 · 形容词",
+            "chunks": [
+              {
+                "text": "Farbe, Licht und Form verändern unsere Wahrnehmung.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "感知动词 · 视觉词汇 · 形容词。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 Kunstwerk 的词性是？",
@@ -1080,27 +2868,109 @@
             "lemma": "société",
             "pos": "名词",
             "meaning": "社会",
-            "note": "阴性抽象名词。"
+            "note": "阴性抽象名词。",
+            "morphology": {
+              "form": "société",
+              "lemma": "société",
+              "features": [
+                "阴性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "construit": {
             "lemma": "construire",
             "pos": "动词",
             "meaning": "构建",
-            "note": "se construire 表示形成。"
+            "note": "se construire 表示形成。",
+            "morphology": {
+              "form": "construit",
+              "lemma": "construire",
+              "features": [
+                "se construire · 直陈式现在时",
+                "第三人称单数",
+                "自反结构"
+              ],
+              "summary": "动词"
+            }
           },
           "règles": {
             "lemma": "règle",
             "pos": "名词",
             "meaning": "规则",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "règles",
+              "lemma": "règle",
+              "features": [
+                "阴性复数。"
+              ],
+              "summary": "名词"
+            }
           },
           "relations": {
             "lemma": "relation",
             "pos": "名词",
             "meaning": "关系",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "relations",
+              "lemma": "relation",
+              "features": [
+                "阴性复数。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 自反代词 + 动词 + par 介词短语",
+            "chunks": [
+              [
+                "La société",
+                "主语",
+                "社会"
+              ],
+              [
+                "se construit",
+                "自反结构",
+                "建构起来"
+              ],
+              [
+                "par des règles et des relations",
+                "方式/手段状语",
+                "通过规则和关系"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "se construire 表示“被建构/逐渐形成”，se 是自反代词。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "par 引出方式或手段。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 抽象主语 · 形成表达 · 复数",
+            "chunks": [
+              {
+                "text": "Les institutions organisent une partie de la vie commune.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "抽象主语 · 形成表达 · 复数。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -1117,27 +2987,109 @@
             "lemma": "Gesellschaft",
             "pos": "名词",
             "meaning": "社会",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "gesellschaft",
+              "lemma": "Gesellschaft",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "entsteht": {
             "lemma": "entstehen",
             "pos": "动词",
             "meaning": "形成",
-            "note": "第三人称单数。"
+            "note": "第三人称单数。",
+            "morphology": {
+              "form": "entsteht",
+              "lemma": "entstehen",
+              "features": [
+                "Präsens",
+                "第三人称单数",
+                "不及物动词"
+              ],
+              "summary": "动词"
+            }
           },
           "durch": {
             "lemma": "durch",
             "pos": "介词",
             "meaning": "通过",
-            "note": "通常接第四格。"
+            "note": "通常接第四格。",
+            "morphology": {
+              "form": "durch",
+              "lemma": "durch",
+              "features": [
+                "通常接第四格。"
+              ],
+              "summary": "介词"
+            }
           },
           "beziehungen": {
             "lemma": "Beziehung",
             "pos": "名词",
             "meaning": "关系",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "beziehungen",
+              "lemma": "Beziehung",
+              "features": [
+                "阴性复数。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "主语 + 状态动词 + durch 介词短语",
+            "chunks": [
+              [
+                "Eine Gesellschaft",
+                "主语",
+                "一个社会"
+              ],
+              [
+                "entsteht",
+                "谓语",
+                "形成"
+              ],
+              [
+                "durch Regeln und Beziehungen",
+                "方式状语",
+                "通过规则和关系"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "entstehen 是不及物动词，表示形成、产生。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "durch 固定支配第四格。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 抽象主语 · 形成表达 · 复数",
+            "chunks": [
+              {
+                "text": "Institutionen organisieren einen Teil des gemeinsamen Lebens.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "抽象主语 · 形成表达 · 复数。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 durch 通常要求后面的名词使用哪一格？",
@@ -1173,27 +3125,108 @@
             "lemma": "apprendre",
             "pos": "动词",
             "meaning": "学习",
-            "note": "不定式可作主语。"
+            "note": "不定式可作主语。",
+            "morphology": {
+              "form": "apprendre",
+              "lemma": "apprendre",
+              "features": [
+                "不定式",
+                "作主语"
+              ],
+              "summary": "动词"
+            }
           },
           "manière": {
             "lemma": "manière",
             "pos": "名词",
             "meaning": "方式",
-            "note": "manière de + 不定式。"
+            "note": "manière de + 不定式。",
+            "morphology": {
+              "form": "manière",
+              "lemma": "manière",
+              "features": [
+                "manière de + 不定式。"
+              ],
+              "summary": "名词"
+            }
           },
           "connaissance": {
             "lemma": "connaissance",
             "pos": "名词",
             "meaning": "知识",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "connaissance",
+              "lemma": "connaissance",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "questions": {
             "lemma": "question",
             "pos": "名词",
             "meaning": "问题",
-            "note": "阴性复数。"
+            "note": "阴性复数。",
+            "morphology": {
+              "form": "questions",
+              "lemma": "question",
+              "features": [
+                "阴性复数。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "不定式作主语 + être + 不定式补语",
+            "chunks": [
+              [
+                "Apprendre",
+                "不定式主语",
+                "学习"
+              ],
+              [
+                "c'est changer",
+                "解释结构 + 不定式",
+                "就是改变"
+              ],
+              [
+                "sa manière de comprendre le monde",
+                "名词短语 + de 不定式",
+                "自己理解世界的方式"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "apprendre 以不定式形式作主语；c'est 用于解释或定义。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "manière de + 不定式表示做某事的方式。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 不定式作主语 · 抽象名词 · 观点表达",
+            "chunks": [
+              {
+                "text": "La connaissance grandit lorsque nous posons de bonnes questions.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "不定式作主语 · 抽象名词 · 观点表达。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -1210,27 +3243,108 @@
             "lemma": "lernen",
             "pos": "名词化动词",
             "meaning": "学习",
-            "note": "句首大写的 Lernen 作主语。"
+            "note": "句首大写的 Lernen 作主语。",
+            "morphology": {
+              "form": "lernen",
+              "lemma": "lernen",
+              "features": [
+                "名词化不定式",
+                "中性名词"
+              ],
+              "summary": "名词化动词"
+            }
           },
           "sicht": {
             "lemma": "Sicht",
             "pos": "名词",
             "meaning": "视角",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "sicht",
+              "lemma": "Sicht",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "wissen": {
             "lemma": "Wissen",
             "pos": "名词",
             "meaning": "知识",
-            "note": "中性抽象名词。"
+            "note": "中性抽象名词。",
+            "morphology": {
+              "form": "wissen",
+              "lemma": "Wissen",
+              "features": [
+                "中性抽象名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "wenn": {
             "lemma": "wenn",
             "pos": "连词",
             "meaning": "当；如果",
-            "note": "从句变位动词放末尾。"
+            "note": "从句变位动词放末尾。",
+            "morphology": {
+              "form": "wenn",
+              "lemma": "wenn",
+              "features": [
+                "从句变位动词放末尾。"
+              ],
+              "summary": "连词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "名词化不定式主语 + 动词 + 第四格宾语 + zu 不定式",
+            "chunks": [
+              [
+                "Lernen",
+                "名词化不定式主语",
+                "学习"
+              ],
+              [
+                "bedeutet",
+                "谓语",
+                "意味着"
+              ],
+              [
+                "die eigene Sicht auf die Welt zu verändern",
+                "第四格宾语 + zu 不定式",
+                "改变自己看世界的视角"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "动词不定式大写可名词化：das Lernen；此处作主语。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "bedeuten + 不定式结构；zu verändern 位于句末。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 不定式作主语 · 抽象名词 · 观点表达",
+            "chunks": [
+              {
+                "text": "Wissen wächst, wenn wir gute Fragen stellen.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "不定式作主语 · 抽象名词 · 观点表达。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "德语 wenn 引导从句时，变位动词通常位于哪里？",
@@ -1266,27 +3380,107 @@
             "lemma": "langue",
             "pos": "名词",
             "meaning": "语言",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "langue",
+              "lemma": "langue",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "découvrir": {
             "lemma": "découvrir",
             "pos": "动词",
             "meaning": "发现",
-            "note": "不定式。"
+            "note": "不定式。",
+            "morphology": {
+              "form": "découvrir",
+              "lemma": "découvrir",
+              "features": [
+                "不定式。"
+              ],
+              "summary": "动词"
+            }
           },
           "penser": {
             "lemma": "penser",
             "pos": "动词",
             "meaning": "思考",
-            "note": "不定式。"
+            "note": "不定式。",
+            "morphology": {
+              "form": "penser",
+              "lemma": "penser",
+              "features": [
+                "不定式。"
+              ],
+              "summary": "动词"
+            }
           },
           "regard": {
             "lemma": "regard",
             "pos": "名词",
             "meaning": "目光；看法",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "regard",
+              "lemma": "regard",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "不定式作主语 + c'est + 不定式宾语 + 比较限定词",
+            "chunks": [
+              [
+                "Lire dans une autre langue",
+                "不定式短语作主语",
+                "用另一种语言阅读"
+              ],
+              [
+                "c'est découvrir",
+                "解释结构 + 不定式",
+                "就是发现"
+              ],
+              [
+                "une autre manière de penser",
+                "直接宾语 + de 不定式",
+                "另一种思考方式"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "Lire 是不定式，整个短语作主语；c'est 用于给出解释。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "une autre manière de penser 表示另一种思考方式。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 综合复习 · 语言比较 · 个人表达",
+            "chunks": [
+              {
+                "text": "Les mots ne décrivent pas seulement le monde ; ils orientent notre regard.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "综合复习 · 语言比较 · 个人表达。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "de": {
         "title": "Deutsch",
@@ -1303,27 +3497,108 @@
             "lemma": "Sprache",
             "pos": "名词",
             "meaning": "语言",
-            "note": "阴性名词。"
+            "note": "阴性名词。",
+            "morphology": {
+              "form": "sprache",
+              "lemma": "Sprache",
+              "features": [
+                "阴性名词。"
+              ],
+              "summary": "名词"
+            }
           },
           "lesen": {
             "lemma": "lesen",
             "pos": "动词",
             "meaning": "阅读",
-            "note": "zu lesen 是带 zu 的不定式。"
+            "note": "zu lesen 是带 zu 的不定式。",
+            "morphology": {
+              "form": "lesen",
+              "lemma": "lesen",
+              "features": [
+                "zu 不定式",
+                "作主语"
+              ],
+              "summary": "动词"
+            }
           },
           "wörter": {
             "lemma": "Wort",
             "pos": "名词",
             "meaning": "词语",
-            "note": "复数形式。"
+            "note": "复数形式。",
+            "morphology": {
+              "form": "wörter",
+              "lemma": "Wort",
+              "features": [
+                "复数形式。"
+              ],
+              "summary": "名词"
+            }
           },
           "blick": {
             "lemma": "Blick",
             "pos": "名词",
             "meaning": "目光；视角",
-            "note": "阳性名词。"
+            "note": "阳性名词。",
+            "morphology": {
+              "form": "blick",
+              "lemma": "Blick",
+              "features": [
+                "阳性名词。"
+              ],
+              "summary": "名词"
+            }
           }
-        }
+        },
+        "analysis": [
+          {
+            "pattern": "带 zu 不定式短语作主语 + heißen + zu 不定式",
+            "chunks": [
+              [
+                "In einer anderen Sprache zu lesen",
+                "zu 不定式短语作主语",
+                "用另一种语言阅读"
+              ],
+              [
+                "heißt",
+                "谓语",
+                "意味着"
+              ],
+              [
+                "eine andere Art zu denken zu entdecken",
+                "第四格宾语 + zu 不定式",
+                "发现另一种思考方式"
+              ]
+            ],
+            "grammar": [
+              {
+                "title": "核心语法",
+                "detail": "zu lesen 构成不定式短语并整体作主语。"
+              },
+              {
+                "title": "语序与搭配",
+                "detail": "heißt 是 heißen 的第三人称单数；zu entdecken 是不定式补语。"
+              }
+            ]
+          },
+          {
+            "pattern": "补充句 · 综合复习 · 语言比较 · 个人表达",
+            "chunks": [
+              {
+                "text": "Wörter beschreiben nicht nur die Welt; sie lenken unseren Blick.",
+                "role": "完整句",
+                "meaning": "先确认主语与变位动词，再定位宾语或介词短语。"
+              }
+            ],
+            "grammar": [
+              {
+                "title": "本课语法重点",
+                "detail": "综合复习 · 语言比较 · 个人表达。先找出变位动词，再观察主语、宾语和修饰语之间的关系。"
+              }
+            ]
+          }
+        ]
       },
       "question": {
         "prompt": "这套课程最强调什么？",
