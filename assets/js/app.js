@@ -24,18 +24,19 @@ function resolveWord(w,l,x=current()){
 function lessonVocabularyPanel(x,l){
  const profile=getLessonVocabularyProfile(x[l].words,S.vocabulary,l);
  const labels={new:"新词",saved:"已收藏",recalled:"已复习"};
- return '<section class="lesson-vocab-panel"><div class="lesson-vocab-heading"><div><span>READING READINESS · 本课核心词汇</span><strong>'+profile.collected+' / '+profile.total+' 已收录</strong></div><span class="lesson-vocab-percent">'+profile.coveragePct+'%</span></div><div class="lesson-vocab-track"><span style="width:'+profile.coveragePct+'%"></span></div><div class="lesson-vocab-legend"><span><i class="new-dot"></i>新词 '+profile.newCount+'</span><span><i class="saved-dot"></i>已收藏 '+profile.savedCount+'</span><span><i class="recalled-dot"></i>已复习 '+profile.recalledCount+'</span></div><div class="lesson-vocab-words">'+profile.items.map(item=>'<span class="lesson-vocab-word '+item.status+'">'+esc(item.form)+'</span>').join("")+'</div>'+(profile.newCount?'<button class="button quiet lesson-vocab-add" data-add-lesson-words="'+l+'">收藏本课 '+profile.newCount+' 个新词</button>':'<span class="lesson-vocab-complete">本课核心词汇已全部收录</span>')+'</section>';
+ return '<section class="lesson-vocab-panel"><div class="lesson-vocab-heading"><div><span>VOCABULARY COVERAGE · 本课核心词汇</span><strong>'+profile.collected+' / '+profile.total+' 已收录</strong></div><span class="lesson-vocab-percent">'+profile.coveragePct+'%</span></div><div class="lesson-vocab-track"><span style="width:'+profile.coveragePct+'%"></span></div><div class="lesson-vocab-legend"><span><i class="new-dot"></i>新词 '+profile.newCount+'</span><span><i class="saved-dot"></i>已收藏 '+profile.savedCount+'</span><span><i class="recalled-dot"></i>已复习 '+profile.recalledCount+'</span></div><div class="lesson-vocab-words">'+profile.items.map(item=>'<span class="lesson-vocab-word '+item.status+'">'+esc(item.form)+'</span>').join("")+'</div>'+(profile.newCount?'<button class="button quiet lesson-vocab-add" data-add-lesson-words="'+l+'">收藏本课 '+profile.newCount+' 个新词</button>':'<span class="lesson-vocab-complete">本课核心词汇已全部收录</span>')+'</section>';
 }
 function saveLessonVocabulary(lang){
  const x=current(),profile=getLessonVocabularyProfile(x[lang].words,S.vocabulary,lang);
- const pending=profile.items.filter(item=>item.status==="new");
+ const pending=profile.items.filter(item=>item.status==="new"),seen=new Set(S.vocabulary.map(card=>card.id));
  if(!pending.length){toast("本课核心词汇已全部收录");return}
+ let added=0;
  for(const item of pending){
-  const entry=x[lang].words[item.form];
-  const example=x[lang].sentences.find(sentence=>norm(sentence).includes(norm(item.form)))||"";
-  S.vocabulary.push(makeVocabularyCard({lang,word:item.form,entry,day:x.day,sentence:example}));
+  const entry=x[lang].words[item.form],card=makeVocabularyCard({lang,word:item.form,entry,day:x.day,sentence:x[lang].sentences.find(sentence=>norm(sentence).includes(norm(item.form)))||""});
+  if(seen.has(card.id))continue;
+  seen.add(card.id);S.vocabulary.push(card);added++;
  }
- persistVocabulary();course();toast("已收藏 "+pending.length+" 个 "+(lang==="fr"?"法语":"德语")+"新词");
+ persistVocabulary();course();toast("已收藏 "+added+" 个 "+(lang==="fr"?"法语":"德语")+"新词");
 }
 function saveSelectedWord(){
  const selected=S.selectedWord;if(!selected)return;
